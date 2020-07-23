@@ -1,0 +1,10 @@
+```
+%battledrones_active%
+%battledrones_coins%
+%battledrones_group%
+%battledrones_health%
+%battledrones_health_max%
+%battledrones_health_bar%
+%battledrones_ammo%
+%battledrones_ammo_max%
+```
