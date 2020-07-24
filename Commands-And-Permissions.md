@@ -26,4 +26,17 @@ battledrones.command.lock
 battledrones.command.sound
 battledrones.command.group
 battledrones.command.give
+
+Drones:
+battledrones.shop.laser
+battledrones.shop.rocket
+battledrones.shop.machine.gun
+battledrones.shop.shield.generator
+battledrones.shop.healing
+
+battledrones.player.laser
+battledrones.player.rocket
+battledrones.player.machine.gun
+battledrones.player.shield.generator
+battledrones.player.healing
 ```
