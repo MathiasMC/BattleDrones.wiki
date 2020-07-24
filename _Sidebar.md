@@ -9,3 +9,5 @@
 * [PlaceholderAPI](https://github.com/MathiasMC/BattleDrones/wiki/PlaceholderAPI)
 
 * [API](https://github.com/MathiasMC/BattleDrones/wiki/API)
+
+* [Laser Drone](https://github.com/MathiasMC/BattleDrones/wiki/Laser)
