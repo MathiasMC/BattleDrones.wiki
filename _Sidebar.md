@@ -6,4 +6,4 @@
 
 * [PlaceholderAPI](https://github.com/MathiasMC/BattleDrones/wiki/PlaceholderAPI)
 
-* [API](https://github.com/MathiasMC/PvPLevels/wiki/API)
+* [API](https://github.com/MathiasMC/BattleDrones/wiki/API)
