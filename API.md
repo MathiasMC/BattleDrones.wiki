@@ -1,5 +1,3 @@
-# API
-
 You can access the api with ```BattleDronesAPI battledrones = new BattleDronesAPI();```
 
 ```
