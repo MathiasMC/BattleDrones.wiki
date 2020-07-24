@@ -27,6 +27,8 @@ battledrones.command.sound
 battledrones.command.group
 battledrones.command.give
 
+battledrones.bypass.drone-amount
+
 Drones:
 battledrones.shop.laser
 battledrones.shop.rocket
