@@ -20,7 +20,7 @@
   <summary>Drones</summary>
     <details>
       <summary>&nbsp; Energy</summary>
-      &nbsp; &nbsp; &nbsp; &nbsp; Laser
+      &nbsp; &nbsp; &nbsp; &nbsp; <a href="https://github.com/MathiasMC/BattleDrones/wiki/Laser">Laser</a>
     </details>
     <details>
       <summary>&nbsp; Kinetic</summary>
