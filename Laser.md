@@ -15,8 +15,7 @@ File: `drones/energy/laser.yml`
 | max-ammo-slots | Integer | Defines the maximum number of available slots in the ammo menu. |
 | health        | Integer  | Drone health. Players deals 1 damage per hit. |
 | regen:<br/>>  health<br/>> delay<br/>--| -<br/>Integer<br/>Integer<br/>- | Drone health regeneration.<br/>Amount of HP for regeneration.<br/>Delay between regeneration in seconds.<br/>*Note. Regeneration only works when the drone is active.* |
-
-`hit-commands` is the commands run when the drone is hit
+| hit-commands  | String | A list of commands to be executed when the drone is attacked. |
 
 `particle-line` is the line of particles it creates
 
