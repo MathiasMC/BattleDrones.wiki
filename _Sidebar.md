@@ -17,7 +17,7 @@
 * [Machine Gun Drone](https://github.com/MathiasMC/BattleDrones/wiki/Machine-Gun-Drone)
 
 <details>
-  <summary>Drones</summary>
+  <summary><b>Drones</b></summary>
     <details>
       <summary>&nbsp; Energy</summary>
       &nbsp; &nbsp; &nbsp; &nbsp; <a href="https://github.com/MathiasMC/BattleDrones/wiki/Laser">Laser</a>
