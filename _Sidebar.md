@@ -24,7 +24,7 @@
     </details>
     <details>
       <summary>&nbsp; Kinetic</summary>
-      &nbsp; &nbsp; &nbsp; &nbsp; Machine gun
+      &nbsp; &nbsp; &nbsp; &nbsp; <a href="https://github.com/MathiasMC/BattleDrones/wiki/Machine-Gun-Drone">Machine gun</a>
     </details>
     <details>
       <summary>&nbsp; Explode</summary>
