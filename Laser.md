@@ -9,7 +9,7 @@ File: `drones/energy/laser.yml`
 | max      | Integer  | Maximum damage of one shot.<br/>*Note. When calculating damage, armor, enchantments, resistance status effect are taken into account.* |
 | range    | Integer  | Attack range in blocks. |
 | cooldown | Integer  | Delay between shots in ticks. 1 tick = 0.05 sec, 1 sec = 20 ticks. |
-| accuracy | Double   | Procentage to hit max damage. Must be between 0.00-1.00. |
+| accuracy | Double   | Chance to hit max damage. Must be between 0.00-1.00 (0.01 = 1 %). |
 | cost     | Integer  | Upgrade cost.<br/>*Note. Not needed for level 1* |
 
 `knockback` is in this format 0.5, 1.8
