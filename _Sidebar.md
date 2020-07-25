@@ -28,7 +28,7 @@
     </details>
     <details>
       <summary>&nbsp; Explode</summary>
-      &nbsp; &nbsp; &nbsp; &nbsp; Rocket
+      &nbsp; &nbsp; &nbsp; &nbsp; <a href="https://github.com/MathiasMC/BattleDrones/wiki/Rocket">Rocket</a>
     </details>
     <details>
       <summary>&nbsp; Protective</summary>
