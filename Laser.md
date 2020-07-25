@@ -11,14 +11,10 @@ File: `drones/energy/laser.yml`
 | cooldown | Integer  | Delay between shots in ticks. 1 tick = 0.05 sec, 1 sec = 20 ticks. |
 | accuracy | Double   | Chance to hit max damage. Must be between 0.00-1.00 (0.01 = 1 %). |
 | cost     | Integer  | Upgrade cost.<br/>*Note. Not needed for level 1* |
-
-`knockback` is in this format 0.5, 1.8
-
-`max-ammo-slots` the max ammo slots for the current level
-
-`health` the amount of health this drone can have at this level a player deals 1 damage per hit
-
-`regen` amount of health to regen at the delay set
+| knockback | Double  | Defines the distance at which the target will be thrown in blocks. One decimal can be used: 0.5, 1.8, etc. |
+| max-ammo-slots | Integer | Defines the maximum number of available slots in the ammo menu. |
+| health   | Integer  | Drone health. Players deals 1 damage per hit. |
+| regen:<br/>⁣⁣> health<br/>>  delay | <br/>Integer<br/>Integer | Drone health regeneration.<br/>Amount of HP for regeneration.<br/>Delay between regeneration in seconds. |
 
 `hit-commands` is the commands run when the drone is hit
 
