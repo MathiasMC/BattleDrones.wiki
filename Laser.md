@@ -2,19 +2,15 @@ The laser drone is in the category with energy
 
 File: `drones/energy/laser.yml`
 
-`head: name` the head from config.yml
-
-`min` is the minimum damage it will make to an entity
-
-`max` is the maxium damage it will make to an entity
-
-`range` is the amount of blocks it can shoot
-
-`cooldown` cooldown between laser shoots
-
-`accuracy` this can be between 0-1 it is the procentage to hit max damage
-
-`cost` is the amount of coins this drone cost to upgrade `not needed for level 1`
+| Variable | Datatype | Description |
+|----------|----------|-------------|
+| head     | String   | Defines the drone texture. Must match any variable under `heads` in the `config.yml`. |
+| min      | Integer  | Minimum damage of one shot.<br/>*Note. When calculating damage, armor, enchantments, resistance status effect are taken into account.* |
+| max      | Integer  | Maximum damage of one shot.<br/>*Note. When calculating damage, armor, enchantments, resistance status effect are taken into account.* |
+| range    | Integer  | Attack range in blocks. |
+| cooldown | Integer  | Delay between shots in ticks |
+| accuracy | Double   | Procentage to hit max damage. Must be between 0.00-1.00. |
+| cost     | Integer  | Upgrade cost.<br/>*Note. Not needed for level 1* |
 
 `knockback` is in this format 0.5, 1.8
 
