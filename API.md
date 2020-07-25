@@ -20,4 +20,6 @@ int getDroneMaxHealth(PlayerConnect playerConnect, String uuid)
 int getDroneAmmo(PlayerConnect playerConnect, String uuid)
 
 int getDroneMaxAmmo(PlayerConnect playerConnect, String uuid)
+
+String getDroneHealthBar(PlayerConnect playerConnect, String uuid)
 ```
