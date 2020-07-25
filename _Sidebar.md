@@ -15,3 +15,24 @@
 * [Rocket Drone](https://github.com/MathiasMC/BattleDrones/wiki/Rocket)
 
 * [Machine Gun Drone](https://github.com/MathiasMC/BattleDrones/wiki/Machine-Gun-Drone)
+
+<details>
+  <summary>Drones</summary>
+    <details>
+      <summary>&nbsp; Energy</summary>
+      &nbsp; &nbsp; &nbsp; &nbsp; Laser
+    </details>
+    <details>
+      <summary>&nbsp; Kinetic</summary>
+      &nbsp; &nbsp; &nbsp; &nbsp; Machine gun
+    </details>
+    <details>
+      <summary>&nbsp; Explode</summary>
+      &nbsp; &nbsp; &nbsp; &nbsp; Rocket
+    </details>
+    <details>
+      <summary>&nbsp; Protective</summary>
+      &nbsp; &nbsp; &nbsp; &nbsp; Shield generator<br/>
+      &nbsp; &nbsp; &nbsp; &nbsp; Healing
+    </details>
+</details>
