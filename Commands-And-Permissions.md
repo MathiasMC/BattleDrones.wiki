@@ -1,11 +1,37 @@
+**Command permissions.**
+
+`/battledrones reload`<br/>
+`battledrones.command.reload`<br/>
+Description: Reload plugin configuration.
+
+`/battledrones shop`<br/>
+`battledrones.command.shop`<br/>
+Description: Opens the drone shop.
+
+`/battledrones menu`<br/>
+`battledrones.command.menu`<br/>
+Description: Opens the drone menu.
+
+`/battledrones save`<br/>
+`battledrones.command.save`<br/>
+Description: Saves to the database.
+
+`/battledrones unlock <droneType> <player>`<br/>
+`battledrones.command.unlock`<br/>
+Description: Adds drone player's drone menu.
+
+`/battledrones lock <droneType> <player>`<br/>
+`battledrones.command.lock`<br/>
+Description: Removes a drone from a player's drone menu.
+
+`/battledrones group set <player> <groupName>`<br/>
+`battledrones.command.group`<br/>
+Description: Assigns a group to a player.<br/>
+**Note:** The group must be preconfigured in each drone config.
 ```
-/battledrones reload
-/battledrones shop
-/battledrones menu
-/battledrones save
-/battledrones unlock <droneType> <player>
-/battledrones lock <droneType> <player>
-/battledrones group set <player> <groupName>
+
+
+
 /battledrones group reset <player>
 /battledrones message <player> <text>
 /battledrones coins set/add/remove <player> <amount>
@@ -19,12 +45,12 @@ battledrones.command.reload
 battledrones.command.message
 battledrones.command.save
 battledrones.command.coins
-battledrones.command.shop
-battledrones.command.menu
-battledrones.command.unlock
-battledrones.command.lock
+
+
+
+
 battledrones.command.sound
-battledrones.command.group
+
 battledrones.command.give
 
 battledrones.bypass.drone-amount
