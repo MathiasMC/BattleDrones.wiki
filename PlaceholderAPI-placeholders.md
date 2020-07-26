@@ -1,6 +1,6 @@
 # Placeholders.
 
-To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
+To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 
 > `%battledrones_active%`<br/>
 > Description: Returns current active drone.
