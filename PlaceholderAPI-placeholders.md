@@ -3,7 +3,7 @@ Description: Returns current active drone.
 
 `%battledrones_coins%`<br/>
 Description: Returns a player balance.<br/>
-**Note:** This placeholder is relevant only if vault is disabled in the `config.yml`.
+**Note:** This placeholder is relevant only if `vault` is disabled in the `config.yml`.
 
 `%battledrones_group%`<br/>
 Description: Returns a player group.
