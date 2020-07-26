@@ -1,6 +1,6 @@
 # Command permissions.
 
-Main plugin command `/battledrones`, `/bd`.
+**Main plugin command:** `/battledrones`, `/bd`.
 
 > `battledrones.command`<br/>
 > Description: Main command permission node. Without this node, there will be no access to any command.
