@@ -6,7 +6,7 @@
 
 * [Commands And Permissions](https://github.com/MathiasMC/BattleDrones/wiki/Commands-And-Permissions)
 
-* [PlaceholderAPI](https://github.com/MathiasMC/BattleDrones/wiki/PlaceholderAPI)
+* [PlaceholderAPI](https://github.com/MathiasMC/BattleDrones/wiki/PlaceholderAPI-placeholders)
 
 * [API](https://github.com/MathiasMC/BattleDrones/wiki/API)
 
