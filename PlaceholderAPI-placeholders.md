@@ -16,7 +16,7 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 > Description: Returns a current health of active drone.
 
 > `%battledrones_health_max%`<br/>
-> Description: Returns a current drone max health.
+> Description: Returns a max health of active drone.
 
 > `%battledrones_health_bar%`<br/>
 > Description: Returns the health style bar.
