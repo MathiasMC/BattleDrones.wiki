@@ -18,7 +18,7 @@ Description: Saves to the database.
 
 `/battledrones unlock <droneType> <player>`<br/>
 `battledrones.command.unlock`<br/>
-Description: Adds drone player's drone menu.
+Description: Adds a drone to a player's drone menu.
 
 `/battledrones lock <droneType> <player>`<br/>
 `battledrones.command.lock`<br/>
@@ -28,11 +28,12 @@ Description: Removes a drone from a player's drone menu.
 `battledrones.command.group`<br/>
 Description: Assigns a group to a player.<br/>
 **Note:** The group must be preconfigured in each drone config. By default, in the configs is only one group `default`.
+
+`/battledrones group reset <player>`<br/>
+`battledrones.command.group`<br/>
+Description: Reset a player's group to default.<br/>
 ```
 
-
-
-/battledrones group reset <player>
 /battledrones message <player> <text>
 /battledrones coins set/add/remove <player> <amount>
 /battledrones give ammo <droneType> <player> <amount>
@@ -45,9 +46,6 @@ battledrones.command.reload
 battledrones.command.message
 battledrones.command.save
 battledrones.command.coins
-
-
-
 
 battledrones.command.sound
 
