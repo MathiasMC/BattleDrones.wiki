@@ -27,7 +27,7 @@ Description: Removes a drone from a player's drone menu.
 `/battledrones group set <player> <groupName>`<br/>
 `battledrones.command.group`<br/>
 Description: Assigns a group to a player.<br/>
-**Note:** The group must be preconfigured in each drone config.
+**Note:** The group must be preconfigured in each drone config. By default, in the configs is only one group `default`.
 ```
 
 
