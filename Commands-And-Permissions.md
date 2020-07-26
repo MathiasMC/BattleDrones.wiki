@@ -1,5 +1,8 @@
 **Command permissions.**
 
+`battledrones.command`<br/>
+Description: Main command permission node. Without this node, there will be no access to any command.
+
 `/battledrones reload`<br/>
 `battledrones.command.reload`<br/>
 Description: Reload plugin configuration.
@@ -40,7 +43,6 @@ Description: Reset a player's group to default.<br/>
 /battledrones sound <soundName> <world> <x> <y> <z> <volume> <pitch> <player - optional>
 
 Permissions:
-battledrones.command
 battledrones.command.help
 battledrones.command.reload
 battledrones.command.message
