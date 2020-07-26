@@ -1,4 +1,6 @@
-**Command permissions.**
+# Command permissions.
+
+Main plugin command `/battledrones`, `/bd`.
 
 `battledrones.command`<br/>
 Description: Main command permission node. Without this node, there will be no access to any command.
@@ -35,36 +37,62 @@ Description: Assigns a group to a player.<br/>
 `/battledrones group reset <player>`<br/>
 `battledrones.command.group`<br/>
 Description: Reset a player's group to default.<br/>
-```
 
-/battledrones message <player> <text>
-/battledrones coins set/add/remove <player> <amount>
-/battledrones give ammo <droneType> <player> <amount>
-/battledrones sound <soundName> <world> <x> <y> <z> <volume> <pitch> <player - optional>
+`/battledrones message <player> <message>`<br/>
+`battledrones.command.message`<br/>
+Description: Sends a message to a player.
 
-Permissions:
-battledrones.command.help
-battledrones.command.reload
-battledrones.command.message
-battledrones.command.save
-battledrones.command.coins
+`/battledrones coins set/add/remove <player> <amount>`<br/>
+`battledrones.command.coins`<br/>
+Description: Sets/adds/removes coins to a player.<br/>
+**Note:** This command is relevant only if `vault` is disabled in the config.yml.
 
-battledrones.command.sound
+`/battledrones give ammo <droneType> <player> <amount>`<br/>
+`battledrones.command.give`<br/>
+Description: Gives a player ammo.<br/>
+**Note:** `<amount>` must be 1-64.
 
-battledrones.command.give
+`/battledrones sound <soundName> <world> <x> <y> <z> <volume> <pitch> (player)`<br/>
+`battledrones.command.sound`<br/>
+Description: Plays sound.
 
-battledrones.bypass.drone-amount
+`/battledrones help`<br/>
+`battledrones.command.help`<br/>
+Description: Opens help page.
 
-Drones:
-battledrones.shop.laser
-battledrones.shop.rocket
-battledrones.shop.machine.gun
-battledrones.shop.shield.generator
-battledrones.shop.healing
+# Additional permission nodes.
 
-battledrones.player.laser
-battledrones.player.rocket
-battledrones.player.machine.gun
-battledrones.player.shield.generator
-battledrones.player.healing
-```
+`battledrones.shop.laser`<br/>
+Description: Access to purchase the laser drone.
+
+`battledrones.shop.rocket`<br/>
+Description: Access to purchase the rocket drone.
+
+`battledrones.shop.machine.gun`<br/>
+Description: Access to purchase the machine gun drone.
+
+`battledrones.shop.shield.generator`<br/>
+Description: Access to purchase the shield generator drone.
+
+`battledrones.shop.healing`<br/>
+Description: Access to purchase the healing drone.
+
+`battledrones.player.laser`<br/>
+Description: Access to activate the laser drone.
+
+`battledrones.player.rocket`<br/>
+Description: Access to activate the rocket drone.
+
+`battledrones.player.machine.gun`<br/>
+Description: Access to activate the machine gun drone.
+
+`battledrones.player.shield.generator`<br/>
+Description: Access to activate the shield generator drone.
+
+`battledrones.player.healing`<br/>
+Description: Access to activate the healing drone.
+
+# Bypass permissions.
+
+`battledrones.bypass.drone-amount`<br/>
+Description: Bypass the drone limit on a server.
