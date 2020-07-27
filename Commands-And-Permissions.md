@@ -96,4 +96,4 @@
 # Bypass permissions.
 
 > `battledrones.bypass.drone-amount`<br/>
-> Description: Bypass the drone limit on a server.
+> Description: Bypass the drone limit on the server.
