@@ -28,3 +28,16 @@ The variable `type` must be `sphere` for any sphere effect.
 | size          | Integer  | Particle size. |
 | rgb           | Integer  | Defines the particle color in RGB format. |
 | y-offset      | Double   | Defines the shift of sphere center along the y-axis. |
+---
+**Extra variables**
+
+Shield-generator drone:
+| Variable      | Datatype | Description |
+|---------------|----------|-------------|
+| delay         | Integer  | Defines the delay in ticks between the sphere display around the drone when it and its shield is active. |
+---
+Rocket drone (rocket jet effect):
+| Variable      | Datatype | Description |
+|---------------|----------|-------------|
+| tick          | Integer  | Defines how often the sphere will appear, the center of which is the rocket coordinates.<br/>**Note.** The lower this value, the lower performance. |
+| delay         | Integer  | Defines the delay before the appearance of the sphere in ticks. This is necessary for the sphere to appear behind the rocket rather than around it to create a more realistic jet effect. |
