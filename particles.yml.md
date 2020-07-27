@@ -1,6 +1,6 @@
 **This file contains preconfigured particle effects that can be used in drone configuration.**
 
-Depending on the type of effect, each effect config contains a different set of variables. Also in each set of variables there are constant variables that cannot be removed, as well as extra variables that must be added depending on the drone to which the particle effect will be applied. If you added a custom effect, then the changes will take effect after the server is restarted.
+Depending on the type of effect, each effect config contains a different set of variables. Also in each set of variables there are constant variables that cannot be removed, as well as extra variables that must be added depending on the drone to which the particle effect will be applied. If you added a custom effect, then the changes will take effect after the server is restarted.<br/>
 **Note.** *Not all particles can be used. Only for particle `REDSTONE` can a custom color and size be applied.*
 
 # Sphere
