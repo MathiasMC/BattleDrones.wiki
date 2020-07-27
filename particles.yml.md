@@ -1,0 +1,30 @@
+**This file contains preconfigured particle effects that can be used in drone configuration.**
+
+Depending on the type of effect, each effect config contains a different set of variables. Also in each set of variables there are constant variables that cannot be removed, as well as extra variables that must be added depending on the drone to which the particle effect will be applied. If you added a custom effect, then the changes will take effect after the server is restarted.
+
+# Sphere
+General config:
+```yaml
+sphere_effect:
+  type: sphere
+  particle: REDSTONE
+  radius: 3.8
+  distance: 10
+  amount: 1
+  size: 1
+  rgb:
+    r: 255
+    g: 125
+    b: 0
+  y-offset: 0.4
+```
+The variable `type` must be `sphere` for any sphere effect.
+| Variable      | Datatype | Description |
+|---------------|----------|-------------|
+| particle      | String   | Particle type. List of all particles can be found at the [link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html).<br/>**Note.** Not all particles can be used. Only for particle `REDSTONE` can a custom color and size be applied. |
+| radius        | Double   | Sphere radius in blocks. |
+| distance      | Integer  | Defines the rotation angle for calculating the next particle's coordinate as `π / distance`. The lower this value, the more particles will form the sphere.<br>**Important.** This affects performance. For example, if the value is `10`, 1100 particles will be displayed and, accordingly, 1100 calculations will be performed for each particle coordinate. If this value is `5`, then 8400 particles will be displayed and, accordingly, 8400 calculations will be performed for each particle coordinate. |
+| amount        | Integer  | Number of particles in each coordinate. |
+| size          | Integer  | Particle size. |
+| rgb           | Integer  | Defines the particle color in RGB format. |
+| y-offset      | Double   | Defines the shift of sphere center along the y-axis. |
