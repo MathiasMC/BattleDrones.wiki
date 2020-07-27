@@ -30,3 +30,5 @@
       &nbsp; &nbsp; &nbsp; &nbsp; Healing
     </details>
 </details>
+
+[Particle effects](https://github.com/MathiasMC/BattleDrones/wiki/particles.yml)
