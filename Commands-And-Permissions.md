@@ -14,9 +14,17 @@
 > `battledrones.command.shop`<br/>
 > Description: Opens the drone shop.
 
+> `/battledrones shop <player>`<br/>
+> `console only`<br/>
+> Description: Opens the drone shop for specific player.
+
 > `/battledrones menu`<br/>
 > `battledrones.command.menu`<br/>
 > Description: Opens the drone menu.
+
+> `/battledrones menu <player>`<br/>
+> `console only`<br/>
+> Description: Opens the drone menu for specific player.
 
 > `/battledrones save`<br/>
 > `battledrones.command.save`<br/>
