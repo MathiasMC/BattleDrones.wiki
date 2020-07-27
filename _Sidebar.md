@@ -10,7 +10,7 @@
 
 * [API](https://github.com/MathiasMC/BattleDrones/wiki/API)
 
-Drones general configuration
+Drones configuration
 <details>
   <summary>Drones extra configuration</summary>
     <details>
