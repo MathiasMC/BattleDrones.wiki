@@ -12,7 +12,7 @@
 
 Drones general configuration
 <details>
-  <summary><b>Drones extra configuration</b></summary>
+  <summary>Drones extra configuration</summary>
     <details>
       <summary>&nbsp; Energy</summary>
       &nbsp; &nbsp; &nbsp; &nbsp; <a href="https://github.com/MathiasMC/BattleDrones/wiki/Laser">Laser</a>
