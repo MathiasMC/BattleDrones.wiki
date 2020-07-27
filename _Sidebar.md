@@ -10,8 +10,9 @@
 
 * [API](https://github.com/MathiasMC/BattleDrones/wiki/API)
 
+Drones general configuration
 <details>
-  <summary><b>Drones</b></summary>
+  <summary><b>Drones extra configuration</b></summary>
     <details>
       <summary>&nbsp; Energy</summary>
       &nbsp; &nbsp; &nbsp; &nbsp; <a href="https://github.com/MathiasMC/BattleDrones/wiki/Laser">Laser</a>
