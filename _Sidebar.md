@@ -30,6 +30,10 @@ Drones general configuration
       &nbsp; &nbsp; &nbsp; &nbsp; Shield generator<br/>
       &nbsp; &nbsp; &nbsp; &nbsp; Healing
     </details>
+    <details>
+      <summary>&nbsp; Special</summary>
+      &nbsp; &nbsp; &nbsp; &nbsp; <a href="https://github.com/MathiasMC/BattleDrones/wiki/Flamethrower">Flamethrower</a>
+    </details>
 </details>
 
 [Particle effects](https://github.com/MathiasMC/BattleDrones/wiki/particles.yml)
