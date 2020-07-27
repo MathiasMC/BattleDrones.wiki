@@ -23,7 +23,7 @@ The variable `type` must be `sphere` for any sphere effect.
 |---------------|----------|-------------|
 | particle      | String   | Particle type. List of all particles can be found at the [link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html).<br/>**Note.** Not all particles can be used. Only for particle `REDSTONE` can a custom color and size be applied. |
 | radius        | Double   | Sphere radius in blocks. |
-| distance      | Integer  | Defines the rotation angle for calculating the next particle's coordinate as `π / distance`. The lower this value, the more particles will form the sphere.<br>**Important.** This affects performance. For example, if the value is `10`, 1100 particles will be displayed and, accordingly, 1100 calculations will be performed for each particle coordinate. If this value is `5`, then 8400 particles will be displayed and, accordingly, 8400 calculations will be performed for each particle coordinate. |
+| distance      | Integer  | Defines the rotation angle for calculating the next particle's coordinate as `π / distance`. The larger this value, the more particles will form the sphere.<br>**Important.** This affects performance. For example, if the value is `10`, 1100 particles will be displayed and, accordingly, 1100 calculations will be performed for each particle coordinate. If this value is `20`, then 8400 particles will be displayed and, accordingly, 8400 calculations will be performed for each particle coordinate. |
 | amount        | Integer  | Number of particles in each coordinate. |
 | size          | Integer  | Particle size. |
 | rgb           | Integer  | Defines the particle color in RGB format. |
