@@ -10,12 +10,6 @@
 
 * [API](https://github.com/MathiasMC/BattleDrones/wiki/API)
 
-* [Laser Drone](https://github.com/MathiasMC/BattleDrones/wiki/Laser)
-
-* [Rocket Drone](https://github.com/MathiasMC/BattleDrones/wiki/Rocket)
-
-* [Machine Gun Drone](https://github.com/MathiasMC/BattleDrones/wiki/Machine-Gun-Drone)
-
 <details>
   <summary><b>Drones</b></summary>
     <details>
