@@ -85,7 +85,9 @@ The configuration for each drone is in a separate file. The files are located in
 
 ---
 ### Healing drone:
-
+| Variable | Datatype | Description |
+|---------------|----------|-------------|
+| particle:<br>&nbsp; &nbsp;1: | &nbsp;<br>String | Must match the effect name in `particles.yml`.<br>Heal particle effect. |
 
 [Go back](#extra-configuration)
 
