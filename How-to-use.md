@@ -32,7 +32,7 @@ Example:
 ```
 | Variable           | Datatype | Description |
 |--------------------|----------|-------------|
-| COMMANDS:<br>&nbsp; &nbsp;PERMISSION:<br>&nbsp; &nbsp;NO-PERMISSION:<br>&nbsp; &nbsp;LIST: | &nbsp;<br>String<br>String<br>String | &nbsp;<br>Permission node.<br>List of commands that will be executed when clicking on the item **without** having permission defined above.<br>List of commands that will be executed when clicking on the item **with** having permission defined above.
+| COMMANDS:<br>&nbsp; &nbsp;PERMISSION:<br>&nbsp; &nbsp;NO-PERMISSION:<br>&nbsp; &nbsp;LIST: | &nbsp;<br>String<br>String<br>String | &nbsp;<br>Permission node.<br>List of commands that will be executed when clicking on the item **without** having permission defined above.<br>List of commands that will be executed when clicking on the item **with** having permission defined above. |
 
 ---
 # Currency
