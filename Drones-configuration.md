@@ -22,3 +22,32 @@ The configuration for each drone is in a separate file. The files are located in
 
 ## Extra configuration:
 
+- Energy
+    - Laser drone
+- Kinetic
+    - Machine gun drone
+- Explode
+    - Rocket drone
+- Protective
+    - Shield generator drone
+    - Healing drone
+- Special
+    - Flamethrower drone
+
+### Laser drone
+[Go back](#extra-configuration)
+
+### Machine gun drone
+[Go back](#extra-configuration)
+
+### Rocket drone
+[Go back](#extra-configuration)
+
+### Shield generator drone
+[Go back](#extra-configuration)
+
+### Healing drone
+[Go back](#extra-configuration)
+
+### Flamethrower drone
+[Go back](#extra-configuration)
