@@ -16,7 +16,7 @@ The configuration for each drone is in a separate file. The files are located in
 | regen:<br>&nbsp; &nbsp;health<br>&nbsp; &nbsp;delay<br>&nbsp;| &nbsp;<br>Integer<br>Integer<br>&nbsp; | Drone health regeneration.<br>Amount of HP for regeneration.<br>Delay between regeneration in seconds.<br>**Note:** *Regeneration only works when the drone is active.* |
 | hit-commands  | String   | List of commands to be executed when the drone is attacked. |
 | wear-and-tear | Integer  | Defines how many shots the drone should fire to reduce its health by 1 HP. |
-| run           | String   | List of commands to be executed when the drone attacks, depending on the target type.
+| run           | String   | List of commands to be executed when the drone attacks/heals/use ability, depending on the target type.
 | commands      | String   | List of commands to be executed when clicked upgrade item. |
 | messages      | String   | The text above drone. |
 
@@ -29,8 +29,8 @@ The configuration for each drone is in a separate file. The files are located in
 - Explode
     - [Rocket drone](#rocket-drone)
 - Protective
-    - Shield generator drone
-    - Healing drone
+    - [Shield generator drone](#shield-generator-drone)
+    - [Healing drone](#healing-drone)
 - Special
     - Flamethrower drone
 ---
@@ -77,10 +77,18 @@ The configuration for each drone is in a separate file. The files are located in
 
 ---
 ### Shield generator drone
+| Variable | Datatype | Description |
+|---------------|----------|-------------|
+| particle:<br>&nbsp; &nbsp;1:<br>&nbsp; &nbsp;2: | &nbsp;<br>String<br>String | Must match the effect name in `particles.yml`.<br>Particle effect when the drone's ability is ready.<br>Particle effect when the drone's ability is used. |
+
 [Go back](#extra-configuration)
 
+---
 ### Healing drone
+
+
 [Go back](#extra-configuration)
 
+---
 ### Flamethrower drone
 [Go back](#extra-configuration)
