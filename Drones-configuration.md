@@ -32,7 +32,7 @@ The configuration for each drone is in a separate file. The files are located in
     - [Shield generator drone](#shield-generator-drone)
     - [Healing drone](#healing-drone)
 - Special
-    - [Flamethrower drone](#flamethrowe-drone)
+    - [Flamethrower drone](#flamethrower-drone)
 ---
 ### Laser drone:
 | Variable | Datatype | Description |
