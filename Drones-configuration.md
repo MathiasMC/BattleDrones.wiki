@@ -46,7 +46,7 @@ The configuration for each drone is in a separate file. The files are located in
 [Go back](#extra-configuration)
 
 ---
-### Machine gun drone
+### Machine gun drone:
 | Variable | Datatype | Description |
 |---------------|----------|-------------|
 | accuracy      | Double   | The drone deals minimal damage at all times. This variable defines the chance of damage deal from the `min-max` range.<br>Must be between 0.00-1.00 (0.01 = 1 %). |
@@ -57,7 +57,7 @@ The configuration for each drone is in a separate file. The files are located in
 [Go back](#extra-configuration)
 
 ---
-### Rocket drone
+### Rocket drone:
 | Variable | Datatype | Description |
 |---------------|----------|-------------|
 | rocket-head   | String   | Defines the rocket texture. Must match any variable under `heads` in the `config.yml`. |
@@ -76,7 +76,7 @@ The configuration for each drone is in a separate file. The files are located in
 [Go back](#extra-configuration)
 
 ---
-### Shield generator drone
+### Shield generator drone:
 | Variable | Datatype | Description |
 |---------------|----------|-------------|
 | particle:<br>&nbsp; &nbsp;1:<br>&nbsp; &nbsp;2: | &nbsp;<br>String<br>String | Must match the effect name in `particles.yml`.<br>Particle effect when the drone's ability is ready.<br>Particle effect when the drone's ability is used. |
@@ -84,11 +84,11 @@ The configuration for each drone is in a separate file. The files are located in
 [Go back](#extra-configuration)
 
 ---
-### Healing drone
+### Healing drone:
 
 
 [Go back](#extra-configuration)
 
 ---
-### Flamethrower drone
+### Flamethrower drone:
 [Go back](#extra-configuration)
