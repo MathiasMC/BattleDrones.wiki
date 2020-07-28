@@ -2,6 +2,17 @@
 The BattleDrones is GUI-based plugin. There are three GUI types in total: Shop GUI, player drones GUI , drone GUI.<br>
 Configuration files location: `/BattleDrones/gui`.
 
+You can also run commands on gui item:
+```
+0:
+  COMMANDS:
+    PERMISSION: mypermission
+    NO-PERMISSION:
+      - 'command'
+    LIST:
+      - 'command'
+```
+
 ### Shop
 Accessible with the `/bd shop` command. The shop is the place where a player buy drones for built in coins or vault currency (if vault is enabled in the `config.yml`). By console you can also open the shop for specific player with `/bd shop <player>`.
 
