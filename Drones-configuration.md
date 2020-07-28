@@ -75,6 +75,7 @@ The configuration for each drone is in a separate file. The files are located in
 
 [Go back](#extra-configuration)
 
+---
 ### Shield generator drone
 [Go back](#extra-configuration)
 
