@@ -32,7 +32,7 @@ sphere_effect:
 | rgb           | Integer  | Defines the particle color in RGB format. |
 | y-offset      | Double   | Defines the shift of sphere center along the y-axis. |
 ---
-**Extra variables**
+### Extra variables
 
 Shield-generator drone:
 | Variable      | Datatype | Description |
@@ -75,7 +75,7 @@ circle_effect:
 | rgb           | Integer  | Defines the particle color in RGB format. |
 | y-offset      | Double   | Defines the shift of circle center along the y-axis. |
 ---
-**Extra variables**
+## Extra variables
 
 Shield-generator drone:
 | Variable      | Datatype | Description |
