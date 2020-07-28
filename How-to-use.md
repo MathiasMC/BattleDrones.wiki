@@ -1,23 +1,23 @@
-# Shop
-The shop is the place where you buy drones for coins `/bd shop`
+# GUI
+The BattleDrones is GUI-based plugin. There are three GUI types in total: Shop GUI, player drones GUI , drone GUI.<br>
+Configuration files location: `/BattleDrones/gui`.
 
-By console you can also open the shop for the player with `/bd shop <player>`
+### Shop
+Accessible with the `/bd shop` command. The shop is the place where a player buy drones for built in coins or vault currency (if vault is enabled in the `config.yml`). By console you can also open the shop for specific player with `/bd shop <player>`.
 
-# Player menu
-The player menu is the place where you have all your bought drones for you to use `/bd menu`
+### Player menu
+Accessible with the `/bd menu` command. The player menu is the place where a player have all own bought drones. By console you can also open the menu for specific player with `/bd menu <player>`.
 
-By console you can also open the menu for the player with `/bd menu <player>`
+### Drone menu
+Accessible with from `Player menu` by middle click on the drone. The menu may differ depending on the drone type.
 
-# Coins
-To give yourself some coins use this command `/bd coins set/add/remove <player> <amount>`
+### Additional variables
 
-# Lock and unlock
-You can unlock and lock drones by command this will force it for that player
-
-`/bd unlock <droneType> <player>`
-
-`/bd lock <droneType> <player>`
-
-# Detection system
-The drone will detect entity´s even without ammo so put some ammo in your drone use `/bd give ammo <droneType> <player> <1-64>`
-
+---
+# Currency
+The BattleDrones can use built-in currency `coins` or as well the vault.<br>
+config.yml:
+```yaml
+# Vault (Use vault economy instead of build in coins system)
+vault: false
+```
