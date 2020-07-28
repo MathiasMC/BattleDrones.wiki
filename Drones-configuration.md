@@ -6,8 +6,8 @@ The configuration for each drone is in a separate file. The files are located in
 | Variable | Datatype | Description |
 |---------------|----------|-------------|
 | head          | String   | Defines the drone texture. Must match any variable under `heads` in the `config.yml`. |
-| min           | Integer  | Minimum damage of one shot. |
-| max           | Integer  | Maximum damage of one shot. |
+| min           | Integer  | Minimum damage/heal of one shot/explode/ability. |
+| max           | Integer  | Maximum damage/heal of one shot/explode/ability. |
 | range         | Integer  | Attack range in blocks. Also defines at what distance the drone will detect entities. |
 | cooldown      | Integer  | Delay between shots/ability use in ticks. 1 tick = 0.05 sec, 1 sec = 20 ticks. |
 | cost          | Integer  | Upgrade cost.<br>**Note:** *Not needed for level 1.* |
@@ -27,7 +27,7 @@ The configuration for each drone is in a separate file. The files are located in
 - Kinetic
     - [Machine gun drone](#machine-gun-drone)
 - Explode
-    - Rocket drone
+    - [Rocket drone](rocket-drone)
 - Protective
     - Shield generator drone
     - Healing drone
@@ -39,7 +39,7 @@ The configuration for each drone is in a separate file. The files are located in
 |---------------|----------|-------------|
 | accuracy      | Double   | The drone deals minimal damage at all times. This variable defines the chance of damage deal from the `min-max` range.<br>Must be between 0.00-1.00 (0.01 = 1 %). |
 | knockback     | Double   | Defines the distance at which the target will be thrown in blocks. One decimal can be used: 0.5, 1.8, etc. |
-| particle:<br>&nbsp; &nbsp;1: | &nbsp;<br>String | &nbsp;<br>Laser particle effect. Must match the effect name in `particles.yml`. |
+| particle:<br>&nbsp; &nbsp;1: | &nbsp;<br>String | Must match the effect name in `particles.yml`.<br>Laser particle effect. |
 
 **Note:** When calculating damage for this drone, armor, `protection` enchantment, `resistance` status effect are taken into account.
 
@@ -50,7 +50,7 @@ The configuration for each drone is in a separate file. The files are located in
 | Variable | Datatype | Description |
 |---------------|----------|-------------|
 | accuracy      | Double   | The drone deals minimal damage at all times. This variable defines the chance of damage deal from the `min-max` range.<br>Must be between 0.00-1.00 (0.01 = 1 %). |
-| particle:<br>&nbsp; &nbsp;1: | &nbsp;<br>String | &nbsp;<br>Laser particle effect. Must match the effect name in `particles.yml`. |
+| particle:<br>&nbsp; &nbsp;1: | &nbsp;<br>String | Must match the effect name in `particles.yml`.<br>Shot particle effect. |
 
 **Note:** When calculating damage for this drone, armor, `protection` enchantment, `resistance` status effect are taken into account.
 
@@ -58,6 +58,21 @@ The configuration for each drone is in a separate file. The files are located in
 
 ---
 ### Rocket drone
+| Variable | Datatype | Description |
+|---------------|----------|-------------|
+| rocket-head   | String   | Defines the rocket texture. Must match any variable under `heads` in the `config.yml`. |
+| rocket-speed  | Double   | Defines the rocket speed. One decimal can be used: 0.5, 1.8, etc. |
+| rocket-time   | Integer  | Time to live for the rocket, seconds. |
+| rocket-radius | Integer  | Damage radius in blocks which the rocket will deal damage. |
+| rocket-explosion  | Boolean  | Defines if it should create an explosion on rocket hit. |
+| rocket-explosion-power  | Integer  | If enabled, power of the explosion. |
+| rocket-explosion-fire  | Boolean  | If enabled, create fire on explosion. |
+| rocket-explosion-block  | Boolean  | If enabled, damage blocks. |
+| particle:<br>&nbsp; &nbsp;1:<br>&nbsp; &nbsp;2:<br>&nbsp; &nbsp;3: | &nbsp;<br>String<br>String<br>String | Must match the effect name in `particles.yml`.<br>Rocket explode particle effect.<br>1st rocket jet effect.<br>2nd rocket jet effect. |
+| explode       | String | List of commands that will be executed when the rocket explodes, depending on the entities type that are damaged. |
+
+**Note:** When calculating damage for this drone, armor, `protection` enchantment, `resistance` status effect are taken into account.
+
 [Go back](#extra-configuration)
 
 ### Shield generator drone
