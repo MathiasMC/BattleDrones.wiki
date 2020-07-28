@@ -32,7 +32,7 @@ The configuration for each drone is in a separate file. The files are located in
     - [Shield generator drone](#shield-generator-drone)
     - [Healing drone](#healing-drone)
 - Special
-    - Flamethrower drone
+    - [Flamethrower drone](#flamethrowe-drone)
 ---
 ### Laser drone:
 | Variable | Datatype | Description |
@@ -93,4 +93,15 @@ The configuration for each drone is in a separate file. The files are located in
 
 ---
 ### Flamethrower drone:
+| Variable           | Datatype | Description |
+|--------------------|----------|-------------|
+| projectile-speed   | Integer  | Defines how often the projectile will move in ticks. |
+| projectile-space   | Double   | Defines the distance the projectile will move with frequency `projectile-speed`. |
+| projectile-radius  | Integer  | Defines the distance around the projectile at which the entity can be detected. |
+| setfire-chance     | Double   | Defines the chance to set target on fire. Must be between 0.00-1.00 (0.01 = 1 %). |
+| burning-time       | Integer  | Defines the target burning time in seconds. Each new ignite updates this timer. |
+| particle:<br>&nbsp; &nbsp;1: | &nbsp;<br>String | Must match the effect name in `particles.yml`.<br>Flamethrower particle effect. |
+
 [Go back](#extra-configuration)
+
+---
