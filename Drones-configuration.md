@@ -27,7 +27,7 @@ The configuration for each drone is in a separate file. The files are located in
 - Kinetic
     - [Machine gun drone](#machine-gun-drone)
 - Explode
-    - [Rocket drone](rocket-drone)
+    - [Rocket drone](#rocket-drone)
 - Protective
     - Shield generator drone
     - Healing drone
