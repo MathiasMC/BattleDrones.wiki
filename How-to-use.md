@@ -13,7 +13,7 @@ Accessible with from `Player menu` by middle click on the drone. The menu may di
 
 ### Additional variables
 
-You can add permission nodes and commands that will be executed when you click on an item in the GUI.<br>
+You can add permission nodes and commands that will be executed when you click on an item in the GUI by adding `COMMANDS` option.<br>
 Example:
 ```yaml
 0:
@@ -30,9 +30,11 @@ Example:
       - 'cmd'
       - 'cmd'
 ```
-| Variable                | Datatype | Description |
-|-------------------------|----------|-------------|
-| COMMANDS:<br>&nbsp; &nbsp;PERMISSION:<br>&nbsp; &nbsp;NO-PERMISSION:<br>&nbsp; &nbsp;LIST: | &nbsp;<br>String<br>String<br>String | &nbsp;<br>Permission node.<br>List of commands that will be executed when clicking on the item **without** having permission defined above.<br>List of commands that will be executed when clicking on the item **with** having permission defined above. |
+| Variable | Datatype | Description |
+|----------|----------|-------------|
+| PERMISSION | String | Permission node. |
+| NO-PERMISSION | String | List of commands that will be executed when clicking on the item **without** having permission defined above. |
+| LIST | String | List of commands that will be executed when clicking on the item **with** having permission defined above. |
 
 ---
 # Currency
