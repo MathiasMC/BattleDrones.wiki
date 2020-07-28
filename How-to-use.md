@@ -33,7 +33,7 @@ Example:
 | Variable | Datatype | Description |
 |----------|----------|-------------|
 | PERMISSION | String | Permission node. |
-| NO-PERMISSION | String | List of commands that will be executed when clicking on the item **without** having permission defined above. |
+| NO&#x2011;PERMISSION | String | List of commands that will be executed when clicking on the item **without** having permission defined above. |
 | LIST | String | List of commands that will be executed when clicking on the item **with** having permission defined above. |
 
 ---
