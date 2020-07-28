@@ -82,3 +82,43 @@ Shield-generator drone:
 |---------------|----------|-------------|
 | delay         | Integer  | Defines the delay in ticks between the circle display around the drone when it and its shield is active. |
 ---
+# Line
+Creates a beam of particles.
+
+General config:
+```yaml
+line-effect:
+  type: line
+  particle: FLAME
+  space: 0.1
+  amount: 1
+  size: 3
+  rgb:
+    r: 255
+    g: 165
+    b: 0
+  y-offset: 0.4
+  delay: 0
+```
+| Variable      | Datatype | Description |
+|---------------|----------|-------------|
+| type          | String   | Effect type. Must be `line`. |
+| particle      | String   | Particle type. List of all particles can be found at the [link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html). |
+| space         | Double   | Distance between particles in blocks. |
+| amount        | Integer  | Number of particles in each coordinate. |
+| size          | Integer  | Particle size. |
+| rgb           | Integer  | Defines the particle color in RGB format. |
+| y-offset      | Double   | Defines the shift of all beam particles along the y-axis. |
+---
+### Extra variables
+
+Machine gun drone:
+| Variable      | Datatype | Description |
+|---------------|----------|-------------|
+| distance      | Double   | Defines the beam length in blocks that starts from the drone. |
+---
+
+Flamethrower drone:
+| Variable      | Datatype | Description |
+|---------------|----------|-------------|
+| distance      | Double   | Defines the beam length in blocks that starts from the projectile. |
