@@ -22,7 +22,7 @@
 
 > `/battledrones activate <drone>`<br>
 > `battledrones.command.activate`<br>
-> Description: Activates the drone.
+> Description: Activates the drone.<br>
 > **Note.** Drone must be unlocked.
 
 > `/battledrones deactivate`<br>
