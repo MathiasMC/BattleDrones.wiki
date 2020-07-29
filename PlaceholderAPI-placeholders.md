@@ -1,6 +1,6 @@
-# Placeholders
-
 To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) or/and [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/). For MVdWPlaceholderAPI use `{}` instead `%%`.
+
+## Placeholders
 
 > `%battledrones_active%`<br/>
 > Description: Returns current active drone.
