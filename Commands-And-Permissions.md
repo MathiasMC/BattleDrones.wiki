@@ -59,7 +59,7 @@
 > Description: Activates the drone.<br>
 > **Note.** Drone must be unlocked.
 
-> `/battledrones deactivate <all/drone/player> <waitTime>`<br>
+> `/battledrones deactivate all/drone/player <waitTime>`<br>
 > `battledrones.command.deactivate.other`<br>
 > Description: Deactivates drone(s).<br>
 > `all` - all drones on the whole server.<br>
