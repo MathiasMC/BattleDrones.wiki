@@ -17,6 +17,8 @@ int getDroneHealth(String uuid)
 
 int getDroneMaxHealth(String uuid)
 
+int getDroneHealthPercent(String uuid)
+
 int getDroneAmmo(String uuid)
 
 int getDroneMaxAmmo(String uuid)
