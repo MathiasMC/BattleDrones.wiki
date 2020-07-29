@@ -18,6 +18,9 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 > `%battledrones_health_max%`<br/>
 > Description: Returns a max health of active drone.
 
+> `%battledrones_health_percent%`<br/>
+> Description: Returns a health of active drone in %.
+
 > `%battledrones_health_bar%`<br/>
 > Description: Returns the health style bar.
 
