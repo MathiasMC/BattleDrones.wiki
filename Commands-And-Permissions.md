@@ -104,35 +104,35 @@
 > `battledrones.shop.laser`<br>
 > Description: Access to purchase the laser drone.
 
-> `battledrones.shop.rocket`<br>
-> Description: Access to purchase the rocket drone.
-
-> `battledrones.shop.machine.gun`<br>
-> Description: Access to purchase the machine gun drone.
-
-> `battledrones.shop.shield.generator`<br>
-> Description: Access to purchase the shield generator drone.
-
-> `battledrones.shop.healing`<br>
-> Description: Access to purchase the healing drone.
-
-> `battledrones.shop.flamethrower`<br>
-> Description: Access to purchase the flamethrower drone.
-
 > `battledrones.player.laser`<br>
 > Description: Access to activate the laser drone.
+
+> `battledrones.shop.rocket`<br>
+> Description: Access to purchase the rocket drone.
 
 > `battledrones.player.rocket`<br>
 > Description: Access to activate the rocket drone.
 
+> `battledrones.shop.machine.gun`<br>
+> Description: Access to purchase the machine gun drone.
+
 > `battledrones.player.machine.gun`<br>
 > Description: Access to activate the machine gun drone.
+
+> `battledrones.shop.shield.generator`<br>
+> Description: Access to purchase the shield generator drone.
 
 > `battledrones.player.shield.generator`<br>
 > Description: Access to activate the shield generator drone.
 
+> `battledrones.shop.healing`<br>
+> Description: Access to purchase the healing drone.
+
 > `battledrones.player.healing`<br>
 > Description: Access to activate the healing drone.
+
+> `battledrones.shop.flamethrower`<br>
+> Description: Access to purchase the flamethrower drone.
 
 > `battledrones.player.flamethrower`<br>
 > Description: Access to activate the flamethrower drone.
