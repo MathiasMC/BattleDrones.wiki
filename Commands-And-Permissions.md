@@ -116,6 +116,9 @@
 > `battledrones.shop.healing`<br>
 > Description: Access to purchase the healing drone.
 
+> `battledrones.shop.flamethrower`<br>
+> Description: Access to purchase the flamethrower drone.
+
 > `battledrones.player.laser`<br>
 > Description: Access to activate the laser drone.
 
@@ -130,6 +133,9 @@
 
 > `battledrones.player.healing`<br>
 > Description: Access to activate the healing drone.
+
+> `battledrones.player.flamethrower`<br>
+> Description: Access to activate the flamethrower drone.
 
 # Bypass permissions.
 
