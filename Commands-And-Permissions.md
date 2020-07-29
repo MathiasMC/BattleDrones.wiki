@@ -93,7 +93,7 @@
 > `/battledrones give ammo <droneType> <player> <amount>`<br>
 > `battledrones.command.give`<br>
 > Description: Gives a player ammo.<br>
-> **Note:** `<amount>` must be 1-64.
+> **Note:** `amount` must be 1-64.
 
 > `/battledrones sound <soundName> <world> <x> <y> <z> <volume> <pitch> (player)`<br>
 > `battledrones.command.sound`<br>
