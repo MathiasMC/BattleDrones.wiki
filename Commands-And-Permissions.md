@@ -2,106 +2,139 @@
 
 **Main plugin command:** `/battledrones`, `/bd`.
 
-> `battledrones.command`<br/>
-> Description: Main command permission node.<br/>
+> `battledrones.command`<br>
+> Description: Main command permission node.<br>
 > **Note:** Without this node, there will be no access to any command.
 
-> `/battledrones reload`<br/>
-> `battledrones.command.reload`<br/>
-> Description: Reload plugin configuration.
+## Player commands
 
-> `/battledrones shop`<br/>
-> `battledrones.command.shop`<br/>
+> `/battledrones help`<br>
+> `battledrones.command.help`<br>
+> Description: Opens help page.
+
+> `/battledrones shop`<br>
+> `battledrones.command.shop`<br>
 > Description: Opens the drone shop.
 
-> `/battledrones shop <player>`<br/>
-> `console only`<br/>
-> Description: Opens the drone shop for specific player.
-
-> `/battledrones menu`<br/>
-> `battledrones.command.menu`<br/>
+> `/battledrones menu`<br>
+> `battledrones.command.menu`<br>
 > Description: Opens the drone menu.
 
-> `/battledrones menu <player>`<br/>
-> `console only`<br/>
+> `/battledrones activate <drone>`<br>
+> `battledrones.command.activate`<br>
+> Description: Activates the drone.
+> **Note.** Drone must be unlocked.
+
+> `/battledrones deactivate`<br>
+> `battledrones.command.deactivate`<br>
+> Description: Deactivates current active drone.
+
+## Admin commands
+> `/battledrones reload`<br>
+> `battledrones.command.reload`<br>
+> Description: Reload plugin configuration.
+
+> `/battledrones shop <player>`<br>
+> `console only`<br>
+> Description: Opens the drone shop for specific player.
+
+> `/battledrones menu <player>`<br>
+> `console only`<br>
 > Description: Opens the drone menu for specific player.
 
-> `/battledrones save`<br/>
-> `battledrones.command.save`<br/>
+> `/battledrones save`<br>
+> `battledrones.command.save`<br>
 > Description: Saves to the database.
 
-> `/battledrones unlock <droneType> <player>`<br/>
-> `battledrones.command.unlock`<br/>
+> `/battledrones unlock <droneType> <player>`<br>
+> `battledrones.command.unlock`<br>
 > Description: Adds a drone to a player's drone menu.
 
-> `/battledrones lock <droneType> <player>`<br/>
-> `battledrones.command.lock`<br/>
+> `/battledrones lock <droneType> <player>`<br>
+> `battledrones.command.lock`<br>
 > Description: Removes a drone from a player's drone menu.
 
-> `/battledrones group set <player> <groupName>`<br/>
-> `battledrones.command.group`<br/>
-> Description: Assigns a group to a player.<br/>
+> `/battledrones activate <drone> <player>`<br>
+> `console only`<br>
+> Description: Activates the drone.<br>
+> **Note.** Drone must be unlocked.
+
+> `/battledrones deactivate <all/drone/player> <waitTime>`<br>
+> `battledrones.command.deactivate.other`<br>
+> Description: Deactivates drone(s).<br>
+> `all` - all drones on the whole server.<br>
+> `drone` - specific drone type on the whole server.<br>
+> `player` - drone of specific player.<br>
+> `waitTime` - during this time, player(s) will not be able to activate any other drone.
+
+> `/battledrones group set <player> <groupName>`<br>
+> `battledrones.command.group`<br>
+> Description: Assigns a group to a player.<br>
 > **Note:** The group must be preconfigured in each drone config. By default, in the configs is only one group `default`.
 
-> `/battledrones group reset <player>`<br/>
-> `battledrones.command.group`<br/>
-> Description: Reset a player's group to default.<br/>
+> `/battledrones group reset <player>`<br>
+> `battledrones.command.group`<br>
+> Description: Reset a player's group to default.<br>
 
-> `/battledrones message <player> <message>`<br/>
-> `battledrones.command.message`<br/>
+> `/battledrones message <player> <message>`<br>
+> `battledrones.command.message`<br>
 > Description: Sends a message to a player.
 
-> `/battledrones coins set/add/remove <player> <amount>`<br/>
-> `battledrones.command.coins`<br/>
-> Description: Sets/adds/removes coins to a player.<br/>
+> `battledrones broadcast (permission) <message>`<br>
+> `battledrones.command.broadcast`<br>
+> Description: Sends a broadcast message.<br>
+> `permission` - optional. Only players with a specific permission node will see the message.
+
+> `/battledrones coins set/add/remove <player> <amount>`<br>
+> `battledrones.command.coins`<br>
+> Description: Sets/adds/removes coins to a player.<br>
 > **Note:** This command is relevant only if `vault` is disabled in the config.yml.
 
-> `/battledrones give ammo <droneType> <player> <amount>`<br/>
-> `battledrones.command.give`<br/>
-> Description: Gives a player ammo.<br/>
+> `/battledrones give ammo <droneType> <player> <amount>`<br>
+> `battledrones.command.give`<br>
+> Description: Gives a player ammo.<br>
 > **Note:** `<amount>` must be 1-64.
 
-> `/battledrones sound <soundName> <world> <x> <y> <z> <volume> <pitch> (player)`<br/>
-> `battledrones.command.sound`<br/>
+> `/battledrones sound <soundName> <world> <x> <y> <z> <volume> <pitch> (player)`<br>
+> `battledrones.command.sound`<br>
 > Description: Plays sound.
-
-> `/battledrones help`<br/>
-> `battledrones.command.help`<br/>
-> Description: Opens help page.
 
 # Additional permission nodes.
 
-> `battledrones.shop.laser`<br/>
+> `battledrones.shop.laser`<br>
 > Description: Access to purchase the laser drone.
 
-> `battledrones.shop.rocket`<br/>
+> `battledrones.shop.rocket`<br>
 > Description: Access to purchase the rocket drone.
 
-> `battledrones.shop.machine.gun`<br/>
+> `battledrones.shop.machine.gun`<br>
 > Description: Access to purchase the machine gun drone.
 
-> `battledrones.shop.shield.generator`<br/>
+> `battledrones.shop.shield.generator`<br>
 > Description: Access to purchase the shield generator drone.
 
-> `battledrones.shop.healing`<br/>
+> `battledrones.shop.healing`<br>
 > Description: Access to purchase the healing drone.
 
-> `battledrones.player.laser`<br/>
+> `battledrones.player.laser`<br>
 > Description: Access to activate the laser drone.
 
-> `battledrones.player.rocket`<br/>
+> `battledrones.player.rocket`<br>
 > Description: Access to activate the rocket drone.
 
-> `battledrones.player.machine.gun`<br/>
+> `battledrones.player.machine.gun`<br>
 > Description: Access to activate the machine gun drone.
 
-> `battledrones.player.shield.generator`<br/>
+> `battledrones.player.shield.generator`<br>
 > Description: Access to activate the shield generator drone.
 
-> `battledrones.player.healing`<br/>
+> `battledrones.player.healing`<br>
 > Description: Access to activate the healing drone.
 
 # Bypass permissions.
 
-> `battledrones.bypass.drone-amount`<br/>
+> `battledrones.bypass.drone-amount`<br>
 > Description: Bypass the drone limit on the server.
+
+> `battledrones.bypass.activate`<br>
+> Description: Bypass waiting time for drone activation.
