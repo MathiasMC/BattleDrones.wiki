@@ -65,7 +65,7 @@
 > `all` - all drones on the whole server.<br>
 > `drone` - specific drone type on the whole server.<br>
 > `player` - drone of specific player.<br>
-> `waitTime` - during this time, player(s) will not be able to activate any other drone.
+> `waitTime` - during this time, player(s) will not be able to activate any other drone, seconds.
 
 > `/battledrones group set <player> <groupName>`<br>
 > `battledrones.command.group`<br>
