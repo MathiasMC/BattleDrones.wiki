@@ -13,13 +13,13 @@ ItemStack getHeadFromTexture(String Base64-texture)
 
 ItemStack getHead(String configName)
 
-int getDroneHealth(PlayerConnect playerConnect, String uuid)
+int getDroneHealth(String uuid)
 
-int getDroneMaxHealth(PlayerConnect playerConnect, String uuid)
+int getDroneMaxHealth(String uuid)
 
-int getDroneAmmo(PlayerConnect playerConnect, String uuid)
+int getDroneAmmo(String uuid)
 
-int getDroneMaxAmmo(PlayerConnect playerConnect, String uuid)
+int getDroneMaxAmmo(String uuid)
 
-String getDroneHealthBar(PlayerConnect playerConnect, String uuid)
+String getDroneHealthBar(String uuid)
 ```
