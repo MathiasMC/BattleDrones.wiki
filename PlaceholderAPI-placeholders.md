@@ -18,14 +18,20 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 > `%battledrones_health_max%`<br/>
 > Description: Returns a max health of active drone.
 
-> `%battledrones_health_percent%`<br/>
-> Description: Returns a health of active drone in %.
-
 > `%battledrones_health_bar%`<br/>
 > Description: Returns the health style bar.
+
+> `%battledrones_health_percent%`<br/>
+> Description: Returns a health of active drone in %.
 
 > `%battledrones_ammo%`<br/>
 > Description: Returns a current ammo amount of active drone.
 
 > `%battledrones_ammo_max%`<br/>
 > Description: Returns a max ammo amount of active drone.
+
+> `%battledrones_ammo_bar%`<br/>
+> Description: Returns the ammo style bar.
+
+> `%battledrones_ammo_percent%`<br/>
+> Description: Returns a ammo of active drone in %.
