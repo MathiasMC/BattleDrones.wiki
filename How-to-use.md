@@ -1,5 +1,5 @@
 # GUI
-The BattleDrones is GUI-based plugin. There are three GUI types in total: Shop GUI, player drones GUI , drone GUI. [PlaceholdeAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) placeholders can be used in the GUI configuration.<br>
+The BattleDrones is GUI-based plugin. There are three GUI types in total: Shop GUI, player drones GUI , drone GUI. [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) placeholders can be used in the GUI configuration.<br>
 Configuration files location: `/BattleDrones/gui`.
 
 ### Shop
@@ -26,7 +26,10 @@ Example:
     NO-PERMISSION:
       - 'cmd'
       - 'cmd'
-    LIST:
+    PLAYER:
+      - 'cmd'
+      - 'cmd'
+    CONSOLE:
       - 'cmd'
       - 'cmd'
 ```
