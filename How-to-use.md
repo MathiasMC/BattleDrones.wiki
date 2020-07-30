@@ -37,7 +37,8 @@ Example:
 |----------|----------|-------------|
 | PERMISSION | String | Permission node. |
 | NO&#x2011;PERMISSION | String | List of commands that will be executed when clicking on the item **without** having permission defined above. |
-| LIST | String | List of commands that will be executed when clicking on the item **with** having permission defined above. |
+| PLAYER | String | List of commands that will be executed as player when clicking on the item **with** having permission defined above. |
+| CONSOLE | String | List of commands that will be executed as console when clicking on the item **with** having permission defined above. Placeholder `{player}` can be used here. |
 
 ---
 # Currency
