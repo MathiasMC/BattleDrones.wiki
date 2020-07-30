@@ -17,11 +17,15 @@ int getDroneHealth(String uuid)
 
 int getDroneMaxHealth(String uuid)
 
+String getDroneHealthBar(String uuid)
+
 int getDroneHealthPercent(String uuid)
 
 int getDroneAmmo(String uuid)
 
 int getDroneMaxAmmo(String uuid)
 
-String getDroneHealthBar(String uuid)
+String getDroneAmmoBar(String uuid)
+
+int getDroneAmmoPercent(String uuid)
 ```
