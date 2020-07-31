@@ -137,6 +137,12 @@
 > `battledrones.player.flamethrower`<br>
 > Description: Access to activate the flamethrower drone.
 
+> `battledrones.shop.faf.missile`<br>
+> Description: Access to purchase the f&f missile drone.
+
+> `battledrones.player.faf.missile`<br>
+> Description: Access to activate the f&f missile drone.
+
 # Bypass permissions.
 
 > `battledrones.bypass.drone-amount`<br>
