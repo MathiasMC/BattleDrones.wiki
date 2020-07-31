@@ -28,6 +28,7 @@ The configuration for each drone is in a separate file. The files are located in
     - [Machine gun drone](#machine-gun-drone)
 - Explode
     - [Rocket drone](#rocket-drone)
+    - [F&F missile drone](#ff-missile-drone)
 - Protective
     - [Shield generator drone](#shield-generator-drone)
     - [Healing drone](#healing-drone)
@@ -58,6 +59,25 @@ The configuration for each drone is in a separate file. The files are located in
 
 ---
 ### Rocket drone:
+| Variable | Datatype | Description |
+|---------------|----------|-------------|
+| rocket-head   | String   | Defines the rocket texture. Must match any variable under `heads` in the `config.yml`. |
+| rocket-speed  | Double   | Defines the rocket speed. One decimal can be used: 0.5, 1.8, etc. |
+| rocket-time   | Integer  | Time to live for the rocket, seconds. |
+| rocket-radius | Integer  | Damage radius in blocks which the rocket will deal damage. |
+| rocket-explosion  | Boolean  | Defines if it should create an explosion on rocket hit. |
+| rocket-explosion-power  | Integer  | If enabled, power of the explosion. |
+| rocket-explosion-fire  | Boolean  | If enabled, create fire on explosion. |
+| rocket-explosion-block  | Boolean  | If enabled, damage blocks. |
+| particle:<br>&nbsp; &nbsp;1:<br>&nbsp; &nbsp;2:<br>&nbsp; &nbsp;3: | &nbsp;<br>String<br>String<br>String | Must match the effect name in `particles.yml`.<br>Rocket explode particle effect.<br>1st rocket jet effect.<br>2nd rocket jet effect. |
+| explode       | String | List of commands that will be executed when the rocket explodes, depending on the entities type that are damaged. |
+
+**Note:** When calculating damage for this drone, armor, `protection` enchantment, `resistance` status effect are taken into account.
+
+[Go back](#extra-configuration)
+
+---
+### F&F missile drone:
 | Variable | Datatype | Description |
 |---------------|----------|-------------|
 | rocket-head   | String   | Defines the rocket texture. Must match any variable under `heads` in the `config.yml`. |
