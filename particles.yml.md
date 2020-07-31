@@ -39,7 +39,7 @@ Shield-generator drone:
 |---------------|----------|-------------|
 | delay         | Integer  | Defines the delay in ticks between the sphere display around the drone when it and its shield is active. |
 ---
-Rocket drone (rocket jet effect):
+Rocket/missile jet effect:
 | Variable      | Datatype | Description |
 |---------------|----------|-------------|
 | tick          | Integer  | Defines how often the sphere will appear, the center of which is the rocket coordinates.<br/>**Note.** *The lower this value, the lower performance.* |
