@@ -38,7 +38,7 @@ The configuration for each drone is in a separate file. The files are located in
 ### Laser drone:
 | Variable | Datatype | Description |
 |---------------|----------|-------------|
-| accuracy      | Double   | The drone deals minimal damage at all times. This variable defines the chance of damage deal from the `min-max` range.<br>Must be between 0.00-1.00 (0.01 = 1 %). |
+| chance        | Double   | The drone deals minimal damage at all times. This variable defines the chance of damage deal from the `min-max` range.<br>Must be between 0.00-1.00 (0.01 = 1 %). |
 | knockback     | Double   | Defines the distance at which the target will be thrown in blocks. One decimal can be used: 0.5, 1.8, etc. |
 | particle:<br>&nbsp; &nbsp;1: | &nbsp;<br>String | Must match the effect name in `particles.yml`.<br>Laser particle effect. |
 
@@ -50,7 +50,7 @@ The configuration for each drone is in a separate file. The files are located in
 ### Machine gun drone:
 | Variable | Datatype | Description |
 |---------------|----------|-------------|
-| accuracy      | Double   | The drone deals minimal damage at all times. This variable defines the chance of damage deal from the `min-max` range.<br>Must be between 0.00-1.00 (0.01 = 1 %). |
+| chance        | Double   | The drone deals minimal damage at all times. This variable defines the chance of damage deal from the `min-max` range.<br>Must be between 0.00-1.00 (0.01 = 1 %). |
 | particle:<br>&nbsp; &nbsp;1: | &nbsp;<br>String | Must match the effect name in `particles.yml`.<br>Shot particle effect. |
 
 **Note:** When calculating damage for this drone, armor, `protection` enchantment, `resistance` status effect are taken into account.
