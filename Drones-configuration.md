@@ -29,6 +29,7 @@ The configuration for each drone is in a separate file. The files are located in
 - Explode
     - [Rocket drone](#rocket-drone)
     - [F&F missile drone](#ff-missile-drone)
+    - [Mortar drone](#mortar-drone)
 - Protective
     - [Shield generator drone](#shield-generator-drone)
     - [Healing drone](#healing-drone)
@@ -92,6 +93,11 @@ The configuration for each drone is in a separate file. The files are located in
 | explode       | String | List of commands that will be executed when the rocket explodes, depending on the entities type that are damaged. |
 
 **Note:** When calculating damage for this drone, armor, `protection` enchantment, `resistance` status effect are taken into account.
+
+[Go back](#extra-configuration)
+
+---
+### Mortar drone
 
 [Go back](#extra-configuration)
 
