@@ -3,7 +3,8 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 ## Placeholders
 
 > `%battledrones_active%`<br/>
-> Description: Returns current active drone.
+> Description: Returns current active drone.<br>
+> Can be translated in the `language.yml`.
 
 > `%battledrones_coins%`<br/>
 > Description: Returns a player balance.<br/>
