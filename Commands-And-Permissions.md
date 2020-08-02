@@ -52,7 +52,7 @@
 
 > `/battledrones save`<br>
 > `battledrones.command.save`<br>
-> Description: Saves to the database.
+> Description: Saves cached data to the database.
 
 > `/battledrones unlock <droneType> <player>`<br>
 > `battledrones.command.unlock`<br>
