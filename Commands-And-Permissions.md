@@ -20,6 +20,10 @@
 > `battledrones.command.menu`<br>
 > Description: Opens the drone menu.
 
+> `/battledrones drone`<br>
+> `battledrones.command.drone`<br>
+> Description: Opens menu of the currently active drone.
+
 > `/battledrones activate <drone>`<br>
 > `battledrones.command.activate`<br>
 > Description: Activates the drone.<br>
@@ -28,6 +32,10 @@
 > `/battledrones deactivate`<br>
 > `battledrones.command.deactivate`<br>
 > Description: Deactivates current active drone.
+
+> `/battledrones park`<br>
+> `battledrones.command.park`<br>
+> Description: Park/unpark the drone in current position.
 
 ## Admin commands
 > `/battledrones reload`<br>
@@ -66,6 +74,10 @@
 > `drone` - specific drone type on the whole server.<br>
 > `player` - drone of specific player.<br>
 > `waitTime` - during this time, player(s) will not be able to activate any other drone, seconds.
+
+> `/battledrones park <player>`<br>
+> `console only`<br>
+> Description: Park/unpark the drone in current position of specific player.
 
 > `/battledrones group set <player> <groupName>`<br>
 > `battledrones.command.group`<br>
@@ -118,6 +130,12 @@
 
 > `battledrones.player.faf.missile`<br>
 > Description: Access to activate the f&f missile drone.
+
+> `battledrones.player.mortar`<br>
+> Description: Access to purchase the mortar drone.
+
+> `battledrones.shop.mortar`<br>
+> Description: Access to activate the mortar drone.
 
 > `battledrones.shop.machine.gun`<br>
 > Description: Access to purchase the machine gun drone.
