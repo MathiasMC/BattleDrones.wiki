@@ -95,7 +95,7 @@
 > `battledrones broadcast null/<permission> <message>`<br>
 > `battledrones.command.broadcast`<br>
 > Description: Sends a broadcast message.<br>
-> `null` - for all players.
+> `null` - for all players.<br>
 > `permission` - only players with a specific permission node will see the message.
 
 > `/battledrones coins set/add/remove <player> <amount>`<br>
