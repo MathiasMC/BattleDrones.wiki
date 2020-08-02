@@ -13,6 +13,7 @@ The configuration for each drone is in a separate file. The files are located in
 | cooldown      | Integer  | Delay between shots/ability use in ticks. 1 tick = 0.05 sec, 1 sec = 20 ticks. |
 | angle         | Double   | Custom Euler angle of the drone along X-axis ("face tilt") during shooting. Currently relevant only for mortar drone, but can be used for any type of drone by adding in the drone config. |
 | cost          | Integer  | Upgrade cost.<br>**Note:** *Not needed for level 1.* |
+| park          | Integer  | Park cost. Delete this if parking is free. |
 | max-ammo-slots | Integer | Defines the maximum number of available slots in the ammo menu. |
 | health        | Integer  | Drone health. Players deals 1 damage per hit. |
 | regen:<br>&nbsp; &nbsp;health<br>&nbsp; &nbsp;delay<br>&nbsp;| &nbsp;<br>Integer<br>Integer<br>&nbsp; | Drone health regeneration.<br>Amount of HP for regeneration.<br>Delay between regeneration in seconds.<br>**Note:** *Regeneration only works when the drone is active.* |
