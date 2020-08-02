@@ -100,6 +100,21 @@ The configuration for each drone is in a separate file. The files are located in
 
 ---
 ### Mortar drone
+| Variable | Datatype | Description |
+|---------------|----------|-------------|
+| chance        | Double   | Chance of executing commands in the section `chance-commands`. Placeholder `{player}` can be used, which returns the target player's name. |
+| chance-commands | String | Commands list. |
+| rocket-time   | Integer  | Time to live for the rocket, seconds. |
+| rocket-height | Double   | Defines the height of the projectile's flight. Calculated as `distance / rocket-height`. Where `distance` is the distance between the drone and the target. |
+| rocket-radius | Integer  | Damage radius in blocks which the rocket will deal damage. |
+| rocket-explosion  | Boolean  | Defines if it should create an explosion on rocket hit. |
+| rocket-explosion-power  | Integer  | If enabled, power of the explosion. |
+| rocket-explosion-fire  | Boolean  | If enabled, create fire on explosion. |
+| rocket-explosion-block  | Boolean  | If enabled, damage blocks. |
+| particle:<br>&nbsp; &nbsp;1:<br>&nbsp; &nbsp;2: | &nbsp;<br>String<br>String | Must match the effect name in `particles.yml`.<br>Rocket explode particle effect.<br>Jet effect. |
+| explode       | String | List of commands that will be executed when the rocket explodes, depending on the entities type that are damaged. |
+
+**Note:** When calculating damage for this drone, armor, `protection` enchantment, `resistance` status effect are taken into account.
 
 [Go back](#extra-configuration)
 
