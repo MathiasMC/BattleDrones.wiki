@@ -5,11 +5,13 @@ The configuration for each drone is in a separate file. The files are located in
 
 | Variable | Datatype | Description |
 |---------------|----------|-------------|
+| find-target   | Integer  | Defines the interval between area scans in ticks. |
 | head          | String   | Defines the drone texture. Must match any variable under `heads` in the `config.yml`. |
 | min           | Integer  | Minimum damage/heal of one shot/explode/ability. |
 | max           | Integer  | Maximum damage/heal of one shot/explode/ability. |
 | range         | Integer  | Attack range in blocks. Also defines at what distance the drone will detect entities. |
 | cooldown      | Integer  | Delay between shots/ability use in ticks. 1 tick = 0.05 sec, 1 sec = 20 ticks. |
+| angle         | Double   | Custom Euler angle of the drone along X-axis ("face tilt") during shooting. Currently relevant only for mortar drone, but can be used for any type of drone by adding in the drone config. |
 | cost          | Integer  | Upgrade cost.<br>**Note:** *Not needed for level 1.* |
 | max-ammo-slots | Integer | Defines the maximum number of available slots in the ammo menu. |
 | health        | Integer  | Drone health. Players deals 1 damage per hit. |
