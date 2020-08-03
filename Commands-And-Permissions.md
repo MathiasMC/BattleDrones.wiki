@@ -38,7 +38,7 @@
 > Description: Park/unpark the drone in current position.
 
 ## Admin commands
-> `/battledrones reload`<br>
+> `/battledrones reload all/config/drones/gui/heads/language/particles`<br>
 > `battledrones.command.reload`<br>
 > Description: Reload plugin configuration.
 
