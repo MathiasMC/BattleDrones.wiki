@@ -92,6 +92,11 @@
 > `battledrones.command.message`<br>
 > Description: Sends a message to a player.
 
+> `/battledrones actionbar <player> <time> <text>`<br>
+> `battledrones.command.actionbar`<br>
+> Description: Sends a actionbar message to a player.<br>
+> `time` - defines display time in seconds.
+
 > `battledrones broadcast null/<permission> <message>`<br>
 > `battledrones.command.broadcast`<br>
 > Description: Sends a broadcast message.<br>
