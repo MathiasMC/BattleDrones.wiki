@@ -40,6 +40,17 @@ Example:
 | PLAYER | String | List of commands that will be executed as player when clicking on the item **with** having permission defined above. |
 | CONSOLE | String | List of commands that will be executed as console when clicking on the item **with** having permission defined above. Placeholder `{player}` can be used here. |
 
+**You can also add a visual enchant effect to any item in the GUI or ammo item:**
+```yaml
+0:
+  NAME: 'My new item'
+  LORES: []
+  MATERIAL: BLACK_STAINED_GLASS_PANE
+  AMOUNT: 1
+  OPTIONS:
+    - GLOW
+```
+
 ---
 # Currency
 The BattleDrones can use built-in currency `coins` or as well the vault.<br>
