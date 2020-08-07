@@ -19,6 +19,7 @@ iridium-skyblock:
   island:
     - 'battledrones message {player} &7[&dBattleDrones&7] &cYou cannot spawn your drone, you are not an member of this island.'
 ```
+---
 
 ### Lands
 
