@@ -1,7 +1,7 @@
 ### Iridium Skyblock
 You can allow only spawn drone on island by setting `use: true`
 
-`toggle` section you can remove to disable this if found it will disable the specfices in `disabled` on tp to island this overrides the `use`
+`toggle` section you can remove to disable this if found it will disable the specifies in `disabled` on tp to island this overrides the `use`
 
 ```yaml
 # IridiumSkyblock support (allow only spawn in island)
