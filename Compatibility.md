@@ -19,3 +19,9 @@ iridium-skyblock:
   island:
     - 'battledrones message {player} &7[&dBattleDrones&7] &cYou cannot spawn your drone, you are not an member of this island.'
 ```
+
+### Lands
+
+config.yml: `lands: true`
+
+If enabled, drones will recognize the target as an ally if the drone owner and the target are part of at least one the same land.
