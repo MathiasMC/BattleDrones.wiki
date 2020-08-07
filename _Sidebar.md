@@ -13,3 +13,5 @@
 * [Drones configuration](https://github.com/MathiasMC/BattleDrones/wiki/Drones-configuration)
 
 * [Particle effects](https://github.com/MathiasMC/BattleDrones/wiki/particles.yml)
+
+* [Compatibility](https://github.com/MathiasMC/BattleDrones/wiki/Compatibility)
