@@ -41,4 +41,4 @@ yellow
 
 **-p** - Percentage. Format `-p:<filled>/<left>`.
 
-**-n** - Bossbar's name. Format: `-n:<anyCustomName>` If you do not specify this parameter, then with each shot a new bossbar will appear and this will lead to glitches. The name is needed to update an existing bossbar instead of creating a new one.
+**-n** - Bossbar's name. Format: `-n:<anyCustomName>`. If you do not specify this parameter, then with each shot a new bossbar will appear and this will lead to glitches. The name is needed to update an existing bossbar instead of creating a new one.
