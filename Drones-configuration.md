@@ -7,6 +7,8 @@ The configuration for each drone is in a separate file. The files are located in
 |---------------|----------|-------------|
 | find-target   | Integer  | Defines the interval between area scans in ticks. |
 | head          | String   | Defines the drone texture. Must match any variable under `heads` in the `config.yml`. |
+| model&#x2011;data | Integer | Defines the drone custom 3D model and texture.<br>You must first create it. |
+| model&#x2011;data&#x2011;gui | Integer | Defines the drone custom 2D model and texture (for drone menu).<br>You must first create it. |
 | min           | Integer  | Minimum damage/heal of one shot/explode/ability. |
 | max           | Integer  | Maximum damage/heal of one shot/explode/ability. |
 | range         | Integer  | Attack range in blocks. Also defines at what distance the drone will detect entities. |
@@ -14,7 +16,7 @@ The configuration for each drone is in a separate file. The files are located in
 | angle         | Double   | Custom Euler angle of the drone along X-axis ("face tilt") during shooting. Currently relevant only for mortar drone, but can be used for any type of drone by adding in the drone config. |
 | cost          | Integer  | Upgrade cost.<br>**Note:** *Not needed for level 1.* |
 | park          | Integer  | Park cost. Delete this if parking is free. |
-| max-ammo-slots | Integer | Defines the maximum number of available slots in the ammo menu. |
+| max&#x2011;ammo&#x2011;slots | Integer | Defines the maximum number of available slots in the ammo menu. |
 | health        | Integer  | Drone health. Players deals 1 damage per hit. |
 | regen:<br>&nbsp; &nbsp;health<br>&nbsp; &nbsp;delay<br>&nbsp;| &nbsp;<br>Integer<br>Integer<br>&nbsp; | Drone health regeneration.<br>Amount of HP for regeneration.<br>Delay between regeneration in seconds.<br>**Note:** *Regeneration only works when the drone is active.* |
 | hit-commands  | String   | List of commands to be executed when the drone is attacked. |
