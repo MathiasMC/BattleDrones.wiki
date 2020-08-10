@@ -5,6 +5,32 @@ Configuration files location: `/BattleDrones/gui`.
 ### Shop
 Accessible with the `/bd shop` command. The shop is the place where a player buy drones for built in coins or vault currency (if vault is enabled in the `config.yml`). By console you can also open the shop for specific player with `/bd shop <player>`.
 
+If you want to add a custom drone model to the shop GUI, then remove the variable `HEAD` and add `MODEL-DATA`:
+```yaml
+20:
+  NAME: '&6Laser drone'
+  LORES:
+    - '&f-----------------'
+    - '&fDrones armed with'
+    - '&flaser weapons.'
+    - ' '
+    - '&7Cost: 100 coin(s)'
+  MODEL-DATA: 1234567
+  AMOUNT: 1
+  OPTIONS:
+    - DRONE_LASER_BUY
+  SHOP-COMMANDS:
+    BOUGHT:
+      - 'battledrones message {player} &7[&dBattleDrones&7] &aYou have bought the &6Laser Drone&a!'
+    COINS:
+      - 'battledrones message {player} &7[&dBattleDrones&7] &cYou dont have enough coins to buy the drone!'
+    HAVE:
+      - 'battledrones message {player} &7[&dBattleDrones&7] &cYou already have bought the drone!'
+    PERMISSION:
+      - 'battledrones message {player} &7[&dBattleDrones&7] &cYou dont have access to buy this laser drone.'
+  COST: 100
+```
+
 ### Player menu
 Accessible with the `/bd menu` command. The player menu is the place where a player have all own bought drones. By console you can also open the menu for specific player with `/bd menu <player>`.
 
