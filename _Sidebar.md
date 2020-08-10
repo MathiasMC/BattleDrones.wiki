@@ -17,3 +17,5 @@
 * [Compatibility](https://github.com/MathiasMC/BattleDrones/wiki/Compatibility)
 
 * [CMI bossbar usage](https://github.com/MathiasMC/BattleDrones/wiki/CMI-bossbar-handling)
+
+* [Custom model example](https://github.com/MathiasMC/BattleDrones/wiki/Custom-model-example)
