@@ -1,4 +1,3 @@
-![](https://i.imgur.com/Fq1gs2m.gif)
 Download [BattleDrones.zip](files/BattleDrones.zip)(`Model Created by RinAfter`) and place it in the resourcepacks folder of your minecraft client.
 Add two lines under `default:` in the `laser.yml`:
 ```yaml
