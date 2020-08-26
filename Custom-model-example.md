@@ -36,3 +36,6 @@ Remove line `HEAD` and add `MODEL-DATA: 1234567` in the `energy.yml`:
   COST: 100
 ```
 See how your laser drone looks in the shop GUI, in the drone menu, as well as its 3D model.
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/MathiasMC/BattleDrones/files/exampleTexturePack.gif"/>
+</p>
