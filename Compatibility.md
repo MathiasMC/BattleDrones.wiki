@@ -1,3 +1,10 @@
+### WorldGuard
+Drones will disable attack in the regions in this list
+```yaml
+worldguard:
+  - region
+```
+
 ### Iridium Skyblock
 You can allow only spawn drone on island by setting `use: true`
 
@@ -21,8 +28,24 @@ iridium-skyblock:
 ```
 ---
 
+### Vault
+You can use vault economy instead of build in coins system
+
+For vault money to show in the gui instead of coins you need to replace the lore placeholder with PlaceholderAPI Vault placeholder
+```yaml
+vault: false
+```
+
 ### Lands
 
-config.yml: `lands: true`
-
 If enabled, drones will recognize the target as an ally if the drone owner and the target are part of at least one the same land.
+
+```yaml
+lands: true
+```
+
+### SaberFactions
+If in same faction or ally it will disable attack
+```yaml
+saber-factions: false
+```
