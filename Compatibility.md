@@ -13,7 +13,7 @@ You can allow only spawn drone on island by setting `use: true`
 ```yaml
 # IridiumSkyblock support (allow only spawn in island)
 iridium-skyblock:
-  use: false
+  use: true
   # Remove toggle section to disable
   toggle:
     commands:
@@ -33,7 +33,7 @@ You can use vault economy instead of build in coins system
 
 For vault money to show in the gui instead of coins you need to replace the lore placeholder with PlaceholderAPI Vault placeholder
 ```yaml
-vault: false
+vault: true
 ```
 
 ### Lands
@@ -44,8 +44,14 @@ If enabled, drones will recognize the target as an ally if the drone owner and t
 lands: true
 ```
 
-### SaberFactions
+### SaberFactions & FactionsUUID
 If in same faction or ally it will disable attack
 ```yaml
-saber-factions: false
+factions: true
+```
+
+### Towny Advanced
+If in same town it will disable attack
+```yaml
+towny-advanced: true
 ```
