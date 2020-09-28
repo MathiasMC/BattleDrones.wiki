@@ -80,6 +80,9 @@ You can also add a visual enchant effect to any item in the GUI or ammo item:
 ---
 # Currency
 The BattleDrones can use built-in currency `coins` or as well the vault.<br>
+
+For vault money to show in the gui instead of coins you need to replace the lore placeholder with PlaceholderAPI Vault placeholder
+
 config.yml:
 ```yaml
 # Vault (Use vault economy instead of build in coins system)
