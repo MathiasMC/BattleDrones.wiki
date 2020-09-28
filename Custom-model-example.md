@@ -10,7 +10,7 @@ default:
     model-data-gui: 1234567
 ```
 
-Remove line `HEAD` and add `MODEL-DATA: 1234567` in the `energy.yml`:
+Remove line `HEAD` and add `MODEL-DATA: 1234567` in the `gui/shop/energy.yml`:
 ```yaml
 20:
   NAME: '&6Laser drone'
