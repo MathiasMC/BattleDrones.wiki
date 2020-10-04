@@ -1,8 +1,26 @@
 ### WorldGuard
-Drones will disable attack in the regions in this list
 ```yaml
+# WorldGuard support (disable attack & drone damage in regions) (you can add regions in the list remove [])
+# damage:
+#   - test
 worldguard:
-  - region
+  use: true
+  # Drone type
+  laser:
+    # Drone level
+    1:
+      damage: []
+      players: []
+      animals: []
+      monsters: []
+  # Drone type
+  rocket:
+    # Drone level
+    1:
+      damage: []
+      players: []
+      animals: []
+      monsters: []
 ```
 
 ### Iridium Skyblock
@@ -54,4 +72,10 @@ factions: true
 If in same town it will disable attack
 ```yaml
 towny-advanced: true
+```
+
+### Residence
+If in same residence it will disable attack
+```yaml
+residence: true
 ```
