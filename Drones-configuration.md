@@ -8,7 +8,7 @@ The configuration for each drone is in a separate file. The files are located in
 | find-target   | Integer  | Defines the interval between area scans in ticks. |
 | head          | String   | Defines the drone texture. Must match any variable under `heads` in the `config.yml`. |
 | position:<br>&nbsp; &nbsp;x: 1.575<br>&nbsp; &nbsp;y: 2<br>&nbsp; &nbsp;z: 1.575 | &nbsp;<br>Double | Defines the drone position in the x y z.<br>x z if the same value it is a circle around player<br>but you can create some awesome shapes around player if you have the values a little bit off like x: 1.875 z: 1.575 |
-| block-check   | List  | List of blocks the drone cannot shoot thru |
+| block-check:<br>&nbsp; &nbsp;- WATER<br>&nbsp; &nbsp;- LAVA<br>&nbsp; &nbsp;- VINE   | List  | List of blocks the drone cannot shoot thru |
 | model&#x2011;data | Integer | Defines the drone custom 3D model and texture.<br>You must first create it. *Remove if do not use it*. |
 | model&#x2011;data&#x2011;gui | Integer | Defines the drone custom 2D model and texture (for drone menu).<br>You must first create it. *Remove if do not use it*. |
 | min           | Integer  | Minimum damage/heal of one shot/explode/ability. |
