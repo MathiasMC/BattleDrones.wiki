@@ -67,6 +67,9 @@ Example:
 | CONSOLE | String | List of commands that will be executed as console when clicking on the item **with** having permission defined above. Placeholder `{player}` can be used here. |
 
 You can also add a visual enchant effect to any item in the GUI or ammo item:
+
+You can close the current inventory if you have CLOSE in the options
+
 ```yaml
 0:
   NAME: 'My new item'
@@ -75,6 +78,7 @@ You can also add a visual enchant effect to any item in the GUI or ammo item:
   AMOUNT: 1
   OPTIONS:
     - GLOW
+    - CLOSE
 ```
 
 ---
