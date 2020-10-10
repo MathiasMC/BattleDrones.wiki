@@ -10,3 +10,22 @@
 * Added permissions for drone controller and ammo (infinite) see wiki
 * Fixed if drone has target and fly into an area where not allowed to target it will remove the current target
 * Fixed lightning drone will not return name from language.yml
+
+# How to update
+### config.yml
+Replace or add missing paths
+```yaml
+coming soon
+```
+
+### language.yml
+`language.yml` Replace or add missing paths
+```yaml
+coming soon
+```
+
+### particles.yml
+`particles.yml` add missing paths
+```yaml
+coming soon
+```
