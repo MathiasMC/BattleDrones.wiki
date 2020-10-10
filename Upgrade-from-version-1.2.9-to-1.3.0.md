@@ -28,5 +28,100 @@ coming soon
 ### particles.yml
 `particles.yml` add missing paths
 ```yaml
-coming soon
+activate:
+  type: circle
+  particle: REDSTONE
+  distance: 12
+  radius: 0.8
+  amount: 6
+  size: 1
+  rgb:
+    r: 34
+    g: 188
+    b: 60
+  y-offset: 0.4
+activate-1:
+  type: circle
+  particle: REDSTONE
+  distance: 12
+  radius: 1.1
+  amount: 6
+  size: 1
+  rgb:
+    r: 30
+    g: 159
+    b: 52
+  y-offset: 0.8
+activate-2:
+  type: circle
+  particle: REDSTONE
+  distance: 12
+  radius: 1.3
+  amount: 6
+  size: 1
+  rgb:
+    r: 25
+    g: 132
+    b: 43
+  y-offset: 1.2
+activate-3:
+  type: circle
+  particle: REDSTONE
+  distance: 12
+  radius: 1.3
+  amount: 6
+  size: 1
+  rgb:
+    r: 19
+    g: 105
+    b: 34
+  y-offset: 1.6
+deactivate:
+  type: circle
+  particle: REDSTONE
+  distance: 12
+  radius: 0.8
+  amount: 6
+  size: 1
+  rgb:
+    r: 215
+    g: 31
+    b: 31
+  y-offset: 0.4
+deactivate-1:
+  type: circle
+  particle: REDSTONE
+  distance: 12
+  radius: 1.1
+  amount: 6
+  size: 1
+  rgb:
+    r: 179
+    g: 32
+    b: 32
+  y-offset: 0.8
+deactivate-2:
+  type: circle
+  particle: REDSTONE
+  distance: 12
+  radius: 1.3
+  amount: 6
+  size: 1
+  rgb:
+    r: 145
+    g: 27
+    b: 27
+  y-offset: 1.2
+deactivate-3:
+  type: circle
+  particle: REDSTONE
+  distance: 12
+  radius: 1.3
+  amount: 6
+  size: 1
+  rgb:
+    r: 108
+    g: 21
+    b: 21
+  y-offset: 1.6
 ```
