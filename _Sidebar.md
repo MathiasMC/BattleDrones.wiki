@@ -12,7 +12,7 @@
 
 * [Drones configuration](https://github.com/MathiasMC/BattleDrones/wiki/Drones-configuration)
 
-* [Drone controller](https://github.com/MathiasMC/BattleDrones/wiki/Drone-controller)
+* [Drone controller & Quick Swap](https://github.com/MathiasMC/BattleDrones/wiki/Drone-controller-&-Quick-Swap)
 
 * [Particle effects](https://github.com/MathiasMC/BattleDrones/wiki/particles.yml)
 
