@@ -16,7 +16,138 @@
 ### config.yml
 Replace or add missing paths
 ```yaml
-coming soon
+# Mode (true = automatic or false = manual) (on event)
+mode:
+  gui: true
+  teleport: true
+  swap: true
+
+# Quick spawn/despawn drone with the key you swap items from main hand, off hand
+swap:
+  # Will require a server restart to take effect
+  use: true
+
+  # Cost (vault support) (to disable drone) 0 to disable
+  cost: 100
+
+  # Shift + swap key?
+  shift: true
+
+  particle:
+
+    activate:
+      use: true
+
+      # List of particles to display on drone spawn
+      list:
+        - activate
+        - activate-1
+        - activate-2
+        - activate-3
+
+    deactivate:
+      use: true
+
+      # List of particles to display on drone spawn
+      list:
+        - deactivate
+        - deactivate-1
+        - deactivate-2
+        - deactivate-3
+
+# Drone controller (you can get the controller by using /bd give controller <player> <range>)
+controller:
+
+  use: true
+
+  NAME: '&dDrone controller'
+  LORE:
+    - '&f-----------------'
+    - ''
+    - '&7LMB to select target'
+    - ''
+    - '&7RMB to remove target'
+    - ''
+    - '&7Shift + RMB to switch mode'
+    - ''
+    - '&7Shift + LMB to follow target'
+    - ''
+    - '&7Range: &6{range}'
+    - ''
+    - '&7Only works if has active drone'
+    - ''
+    - '&f-----------------'
+  MATERIAL: GOLDEN_AXE
+
+  follow:
+    # Cost (vault support) (to use follow) 0 to disable
+    cost: 50
+
+  # Damage item 0 to disable
+  damage:
+    select: 2
+    remove: 1
+    follow: 5
+    automatic: 1
+    manual: 1
+
+  # Exclude entity´s (Example silverfish) (entity´s in this list cannot be selected as target)
+  exclude:
+    - villager
+    - vindicator
+    - iron_golem
+    - silverfish
+    # armor_stand is not recommended to remove (you can select your own drone and will cause errors)
+    - armor_stand
+
+  # Line of particles when selecting a target
+  particle:
+    use: true
+    r: 255
+    g: 255
+    b: 255
+    size: 1
+    amount: 1
+    space: 1.8
+
+# Follow path
+follow:
+
+  close:
+    # Range it will apply new speed (drone distance to target is lower than range)
+    range: 5
+    # Speed the drone will fly (0.value is recommend or it will be too fast)
+    speed: 0.25
+
+  middle:
+    speed: 0.2
+
+  far:
+    # Range it will apply new speed (drone distance to target is higher than range)
+    range: 6
+    speed: 0.14
+
+  # You can add as many as you want this is an big circle and small circle with locations around target
+  # Example high point and low point in the y axis
+  locations:
+    1:
+      # Distance is the amount of points in the circle (only integers)
+      distance: 10
+      # Radius and y-offset can be values of 0.0 example)
+      radius: 4
+      y-offset: 1.2
+    2:
+      # Distance is the amount of points in the circle (only integers)
+      distance: 16
+      # Radius and y-offset can be values of 0.0 example)
+      radius: 8
+      y-offset: 2.9
+    3:
+      # Distance is the amount of points in the circle (only integers)
+      distance: 20
+      # Radius and y-offset can be values of 0.0 example)
+      radius: 12
+      y-offset: 4.8
 ```
 
 ### language.yml
