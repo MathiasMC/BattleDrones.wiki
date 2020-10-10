@@ -22,7 +22,41 @@ coming soon
 ### language.yml
 `language.yml` Replace or add missing paths
 ```yaml
-coming soon
+controller:
+  permission:
+    - 'battledrones actionbar {player} 0 &6{drone} &cYou dont have access to use the drone controller'
+  select:
+    - 'battledrones actionbar {player} 0 &6{drone} &aselected &d{target}'
+  found:
+    - 'battledrones actionbar {player} 0 &6{drone} &aNo target found, try again'
+  cannot:
+    - 'battledrones actionbar {player} 0 &6{drone} &c{target} cannot be selected'
+  far:
+    - 'battledrones actionbar {player} 0 &6{drone} &c{target} cannot be selected you are too far away'
+  location:
+    - 'battledrones actionbar {player} 0 &6{drone} &c{target} cannot be selected at this location'
+  plugin:
+    - 'battledrones actionbar {player} 0 &6{drone} &c{target} cannot be selected you are an ally'
+  remove:
+    - 'battledrones actionbar {player} 0 &6{drone} &d{target} &ais now removed as target'
+  no-target:
+    - 'battledrones actionbar {player} 0 &6{drone} &cYou dont currently have any target'
+  manual:
+    - 'battledrones actionbar {player} 0 &6{drone} &aMode is now set to manual'
+  automatic:
+    - 'battledrones actionbar {player} 0 &6{drone} &aMode is now set to automatic'
+  follow-permission:
+    - 'battledrones actionbar {player} 0 &6{drone} &cYou dont have access to use follow'
+  follow-no-target:
+    - 'battledrones actionbar {player} 0 &6{drone} &cYou dont currently have any target'
+  follow-select:
+    - 'battledrones actionbar {player} 0 &6{drone} &awill now follow &d{target}'
+  follow-select-cost:
+    - 'battledrones actionbar {player} 0 &6{drone} &awill now follow &d{target} &7(cost &a{cost}&7)'
+  follow-select-enough:
+    - 'battledrones actionbar {player} 0 &6{drone} &cNot enough coins to use follow target!'
+  follow-remove:
+    - 'battledrones actionbar {player} 0 &6{drone} &d{target} &ais now removed as follow target'
 ```
 
 ### particles.yml
