@@ -171,7 +171,7 @@
 > `battledrones.bypass.controller.durability`<br>
 > Description: Bypass controller durability.
 
-> `battledrones.bypass.ammo`<br>
+> `battledrones.bypass.ammo.*`<br>
 > Description: Bypass ammo on all drones (infinite ammo)
 
 > `battledrones.bypass.ammo.<drone>`<br>
