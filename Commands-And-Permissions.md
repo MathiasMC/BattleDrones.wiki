@@ -40,6 +40,12 @@
 > `battledrones.player.park`<br>
 > Description: Park/unpark the drone in current position.
 
+> `battledrones.player.controller`<br>
+> Description: Access to use controller
+
+> `battledrones.player.controller.follow`<br>
+> Description: Access to use follow target with the controller
+
 ## Admin commands
 
 > `battledrones.admin.*`<br>
@@ -161,3 +167,12 @@
 
 > `battledrones.bypass.drone-worlds.<worldName>`<br>
 > Description: Bypass world limitation in specific world for drone activation.
+
+> `battledrones.bypass.controller.durability`<br>
+> Description: Bypass controller durability.
+
+> `battledrones.bypass.ammo`<br>
+> Description: Bypass ammo on all drones (infinite ammo)
+
+> `battledrones.bypass.ammo.<drone>`<br>
+> Description: Bypass ammo on specific drone (infinite ammo)
