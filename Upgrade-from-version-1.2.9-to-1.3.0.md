@@ -10,6 +10,7 @@
 * Added permissions for drone controller and ammo (infinite) see wiki
 * Fixed if drone has target and fly into an area where not allowed to target it will remove the current target
 * Fixed lightning drone will not return name from language.yml
+* Particles on quick swap
 
 # How to update
 ### config.yml
