@@ -188,6 +188,16 @@ controller:
     - 'battledrones actionbar {player} 0 &6{drone} &cNot enough coins to use follow target!'
   follow-remove:
     - 'battledrones actionbar {player} 0 &6{drone} &d{target} &ais now removed as follow target'
+drone-name:
+  laser: 'Laser'
+  rocket: 'Rocket'
+  faf_missile: 'F&&fF Missile'
+  mortar: 'Mortar'
+  machine_gun: 'Machine Gun'
+  shield_generator: 'Shield Generator'
+  healing: 'Healing'
+  flamethrower: 'Flamethrower'
+  lightning: 'Lightning'
 ```
 
 ### particles.yml
