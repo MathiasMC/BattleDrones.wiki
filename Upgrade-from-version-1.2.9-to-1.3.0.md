@@ -17,12 +17,6 @@
 ### config.yml
 Replace or add missing paths
 ```yaml
-# Mode (true = automatic or false = manual) (on event)
-mode:
-  gui: true
-  teleport: true
-  swap: true
-
 # Quick spawn/despawn drone with the key you swap items from main hand, off hand
 swap:
   # Will require a server restart to take effect
