@@ -151,6 +151,12 @@
 > Description: Access to activate the specific drone.<br>
 > **Note:** `<drone>` must match file name of the drone config.
 
+> `battledrones.gui.toggle.*`<br>
+> Description: Access to use all toggles in the drone menu.<br>
+
+> `battledrones.gui.toggle.<type>`<br>
+> Description: Access to use toggle for the specific type. (players, animals, monsters)<br>
+
 # Bypass permissions.
 
 > `battledrones.bypass.*`<br>
