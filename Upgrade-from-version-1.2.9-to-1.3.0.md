@@ -1,5 +1,6 @@
 # Changelog
 
+* API (Drone Registry and events) you can create completely custom drones
 * Rocket drone projectile will now not explode when hit grass, tall grass
 * Improved the main follow task and shooting for better performence
 * Fixed you can bypass the max drone amount by using quick swap
