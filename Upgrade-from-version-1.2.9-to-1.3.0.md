@@ -321,3 +321,68 @@ You need to add this to every drone file in the drones folder (same section as A
       - '&cfrom the whitelist'
     HEAD: whitelist
 ```
+
+# GUI Files (gui/shop)
+
+```yaml
+You need to add to every file gui/shop but not shop.yml
+
+under the shop drone item remove OPTIONS and replace it with the correct droneName!
+example
+
+21:
+  NAME: '&6Lightning drone'
+  LORES:
+    - '&f-----------------'
+    - '&fDrones armed with'
+    - '&flightning weapons.'
+    - ' '
+    - '&7Cost: 100 coin(s)'
+  HEAD: lightning-1
+  AMOUNT: 1
+  # Here type of drone
+  DRONE: lightning
+  SHOP-COMMANDS:
+    BOUGHT:
+      - 'battledrones message {player} &7[&dBattleDrones&7] &aYou have bought the &6Lightning Drone&a!'
+    COINS:
+      - 'battledrones message {player} &7[&dBattleDrones&7] &cYou dont have enough coins to buy the drone!'
+    HAVE:
+      - 'battledrones message {player} &7[&dBattleDrones&7] &cYou already have bought the drone!'
+    PERMISSION:
+      - 'battledrones message {player} &7[&dBattleDrones&7] &cYou dont have access to buy this lightning drone.'
+  COST: 100
+```
+
+ ```yaml
+and for the shop.yml you need for every category remove OPTIONS and replace it wit the correct category name
+
+23:
+  NAME: '&6Protective'
+  LORES:
+    - '&f-----------------'
+    - '&fDrones armed with'
+    - '&fprotective systems.'
+    - ' '
+    - '&7Click to open category'
+  MATERIAL: SHIELD
+  AMOUNT: 1
+  CATEGORY: protective
+```
+
+
+```yaml
+And the last file gui/player/player.yml you need for every category remove OPTIONS and replace it wit the correct category name
+
+23:
+  NAME: '&6Protective'
+  LORES:
+    - '&f-----------------'
+    - '&fDrones armed with'
+    - '&fprotective systems.'
+    - ' '
+    - '&7Click to open category'
+  MATERIAL: SHIELD
+  AMOUNT: 1
+  CATEGORY: protective
+```
