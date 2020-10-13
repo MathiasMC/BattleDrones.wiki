@@ -2,6 +2,7 @@
 
 * API (Drone Registry and events) you can create completely custom drones
 * Fixed it will load player data and drone data when requesting
+* Removed save schedule will be handled in the plugin
 * WorldGuard fixed `__global__` region does not work
 * Rocket drone projectile will now not explode when hit grass, tall grass
 * Improved the main follow task and shooting for better performence
