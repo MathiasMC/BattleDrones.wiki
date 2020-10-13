@@ -299,3 +299,25 @@ deactivate-3:
     b: 21
   y-offset: 1.6
 ```
+
+# Drone files
+You need to add this to every drone file in the drones folder (same section as AMMO path like this)
+```yaml
+  # Ammo used by this drone and it must match (/bd give ammo)
+  AMMO:
+    NAME: '&6Laser Ammo'
+    LORES:
+      - '&fThis is your drone ammo'
+    MATERIAL: REDSTONE
+    OPTIONS:
+      - GLOW
+
+  # Whitelist player item used by this drone
+  # You can replace head with example MATERIAL: REDSTONE
+  WHITELIST:
+    NAME: '&6{player}'
+    LORES:
+      - '&cRight Click to remove this player'
+      - '&cfrom the whitelist'
+    HEAD: whitelist
+```
