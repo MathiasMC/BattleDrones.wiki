@@ -371,8 +371,9 @@ and for the shop.yml you need for every category remove OPTIONS and replace it w
 ```
 
 
+# GUI File (gui/player/player.yml)
 ```yaml
-And the last file gui/player/player.yml you need for every category remove OPTIONS and replace it wit the correct category name
+you need for every category remove OPTIONS and replace it wit the correct category name
 
 23:
   NAME: '&6Protective'
