@@ -327,7 +327,10 @@ You need to add this to every drone file in the drones folder (same section as A
     HEAD: whitelist
 ```
 
+
+
 # GUI Files (gui/shop)
+# You can skip this step if you run /bd update confirm (it will override current configurations in the gui)
 
 ```yaml
 You need to add to every file gui/shop but not shop.yml
@@ -377,6 +380,7 @@ and for the shop.yml you need for every category remove OPTIONS and replace it w
 
 
 # GUI File (gui/player/player.yml)
+# You can skip this step if you run /bd update confirm (it will override current configurations in the gui)
 ```yaml
 you need for every category remove OPTIONS and replace it wit the correct category name
 
