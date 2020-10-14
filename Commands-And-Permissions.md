@@ -48,6 +48,10 @@
 
 ## Admin commands
 
+> `/battledrones update`<br>
+> `battledrones.admin.update`<br>
+> Description: Push new drone to gui files.
+
 > `battledrones.admin.*`<br>
 > Description: Access to all admin commands.
 
