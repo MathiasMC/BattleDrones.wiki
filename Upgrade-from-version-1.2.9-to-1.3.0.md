@@ -1,6 +1,7 @@
 # Changelog
 
 * API (Drone Registry and events) you can create completely custom drones
+* BattleDrones own drones is added via the API
 * New command /bd update (to push updates to the gui files no need to manually add if i add a new drone)
 * Fixed it will load player data and drone data when requesting
 * Removed save schedule will be handled in the plugin
