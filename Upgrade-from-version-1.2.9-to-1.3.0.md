@@ -153,6 +153,9 @@ follow:
 ### language.yml
 `language.yml` Replace or add missing paths
 ```yaml
+update:
+  permission:
+    - 'battledrones message {player} &7[&dBattleDrones&7] &cYou dont have access to use this command!'
 controller:
   permission:
     - 'battledrones actionbar {player} 0 &6{drone} &cYou dont have access to use the drone controller'
