@@ -8,7 +8,7 @@
 
 * [PlaceholderAPI](https://github.com/MathiasMC/BattleDrones/wiki/PlaceholderAPI-placeholders)
 
-* [API](https://github.com/MathiasMC/BattleDrones/wiki/API)
+* [DroneAPI](https://github.com/MathiasMC/BattleDrones/wiki/DroneAPI)
 
 * [Drones configuration](https://github.com/MathiasMC/BattleDrones/wiki/Drones-configuration)
 
