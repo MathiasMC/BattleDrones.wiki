@@ -55,6 +55,10 @@
 > `battledrones.admin.*`<br>
 > Description: Access to all admin commands.
 
+> `/battledrones help`<br>
+> `battledrones.admin.help`<br>
+> Description: Opens help page.
+
 > `/battledrones reload all/config/drones/gui/heads/language/particles`<br>
 > `battledrones.admin.reload`<br>
 > Description: Reload plugin configuration.
