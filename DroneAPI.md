@@ -24,4 +24,52 @@ DroneAPI.getInstance().setupShop("displayName", lores, "MATERIAL", null, 1, 24, 
 ```
 
 
-## How to make a drone inside an existing category
+## How to make the class for your drone by default drone will have no ability
+
+You need to make the class extends DroneRegistry
+
+```java
+import me.MathiasMC.BattleDrones.api.DroneRegistry;
+import me.MathiasMC.BattleDrones.data.DroneHolder;
+import me.MathiasMC.BattleDrones.data.PlayerConnect;
+import org.bukkit.entity.Player;
+
+public class MyClass extends DroneRegistry {
+
+    public MyClass(MyPlugin plugin, String droneName, String droneCategory) {
+        super(plugin, droneName, droneCategory);
+    }
+
+    @Override
+    public void ability(Player player, PlayerConnect playerConnect, DroneHolder droneHolder) {
+        
+    }
+}
+```
+
+## How to add an ability
+```java
+    @Override
+    public void ability(Player player, PlayerConnect playerConnect, DroneHolder droneHolder) {
+        final String uuid = player.getUniqueId().toString();
+        final ArmorStand drone = playerConnect.head;
+        final FileConfiguration file = DroneAPI.getInstance().getDroneFiles().get(droneName);
+        final String path = playerConnect.getGroup() + "." + droneHolder.getLevel() + ".";
+        final List<String> list = DroneAPI.getInstance().getFileUtils().getBlockCheck(file, path);
+        playerConnect.ability = myPlugin.getServer().getScheduler().runTaskTimer(myPlugin, () -> {
+            final LivingEntity target = DroneAPI.getInstance().getDroneTargets().get(uuid);
+            if (target != null) {
+                if (droneHolder.getAmmo() > 0) {
+                    final Location droneLocation = drone.getLocation();
+                    final Location targetLocation = target.getEyeLocation();
+                    if (drone.hasLineOfSight(target) && DroneAPI.getInstance().getEntityManager().hasBlockSight(drone, droneLocation, targetLocation, list)) {
+
+                    }
+                }
+                playerConnect.setHealing(false);
+            } else {
+                playerConnect.setHealing(true);
+            }
+        }, 0, 20).getTaskId();
+    }
+```
