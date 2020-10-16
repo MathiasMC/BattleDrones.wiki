@@ -1,5 +1,3 @@
-Note available from version 1.3.0 (in progress updating wiki)
-
  * [How to add heads](#how-to-add-heads)
  * [How to register your drone](#how-to-register-your-drone)
  * [How to add placeholders](#placeholders)
@@ -8,7 +6,6 @@ Note available from version 1.3.0 (in progress updating wiki)
  * [Follow](#follow)
  * [Find target](#find-target)
  * [Healing](#healing)
- * [Example code/plugins](#example-code-plugins)
 
 ## How to add heads
 ```java
@@ -151,7 +148,19 @@ This will override all placeholders in the drone gui for this custom drone
 ```
 
 ## How to setup gui files
-Coming soon
 
-## Example code, plugins
-Coming soon
+You will need 4 files for insert a drone into an existing category
+```
+gui/droneName/droneName.yml
+gui/droneName/whitelist.yml
+gui/droneName/ammo.yml
+drones/droneCategory/droneName.yml
+```
+
+and 2 more files if you create your own category
+```
+gui/player/droneCategory.yml
+gui/shop/droneCategory.yml
+```
+
+You can see the default files [here](https://github.com/MathiasMC/BattleDrones/tree/master/src/main/resources)
