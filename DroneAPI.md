@@ -3,10 +3,12 @@ Note available from version 1.3.0 (in progress updating wiki)
  * [How to add heads](#how-to-add-heads)
  * [How to register your drone](#how-to-register-your-drone)
  * [How to add placeholders](#placeholders)
+ * [How to setup gui files](#how-to-setup-gui-files)
  * [Ability](#ability)
  * [Follow](#follow)
  * [Find target](#find-target)
  * [Healing](#healing)
+ * [Example code/plugins](#example-code-plugins)
 
 ## How to add heads
 ```java
@@ -148,3 +150,8 @@ This will override all placeholders in the drone gui for this custom drone
     }
 ```
 
+## How to setup gui files
+Coming soon
+
+## Example code, plugins
+Coming soon
