@@ -149,6 +149,8 @@ This will override all placeholders in the drone gui for this custom drone
 
 ## How to setup gui files
 
+You will need to add inside the plugin
+
 You will need 4 files for insert a drone into an existing category
 ```
 gui/droneName/droneName.yml
