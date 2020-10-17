@@ -1,22 +1,10 @@
 ### WorldGuard
 ```yaml
-# WorldGuard support (disable attack & drone damage in regions) (you can add regions in the list remove [])
-# damage:
-#   - test
-worldguard:
-  use: true
-  # Drone type
-  laser:
-    # Drone level
-    1:
-      damage: []
-      players: []
-      animals: []
-      monsters: []
-  # Drone type
-  rocket:
-    # Drone level
-    1:
+# WorldGuard support (disable attack & drone damage in regions) (drone config)
+# You can also use the __global__ to disable everywhere
+default:
+  1:
+    worldguard:
       damage: []
       players: []
       animals: []
