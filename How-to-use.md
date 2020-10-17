@@ -2,6 +2,16 @@
 The BattleDrones is GUI-based plugin. There are three GUI types in total: Shop GUI, player drones GUI , drone GUI. [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) placeholders can be used in the GUI configuration.<br>
 Configuration files location: `/BattleDrones/gui`.
 
+### Text above drone
+You can improve the performance of BattleDrones with only using 1 line of text this will have so it only teleports 1 armor stand instead of 2
+```yaml
+    name:
+      searching: ''
+      target: ''
+    text:
+      searching: '&aSearching...'
+      target: '&cDetected Enemy...'
+```
 ### Shop
 Accessible with the `/bd shop` command. The shop is the place where a player buy drones for built in coins or vault currency (if vault is enabled in the `config.yml`). By console you can also open the shop for specific player with `/bd shop <player>`.
 
