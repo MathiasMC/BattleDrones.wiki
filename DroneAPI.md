@@ -6,6 +6,7 @@
  * [Follow](#follow)
  * [Find target](#find-target)
  * [Healing](#healing)
+ * [Example plugin](#example-plugin)
 
 ## How to add heads
 ```java
@@ -166,3 +167,7 @@ gui/shop/droneCategory.yml
 ```
 
 You can see the default files [here](https://github.com/MathiasMC/BattleDrones/tree/master/src/main/resources)
+
+
+## Example plugin
+[ExampleDrones.jar](files/ExampleDrones.jar)
