@@ -170,4 +170,7 @@ You can see the default files [here](https://github.com/MathiasMC/BattleDrones/t
 
 
 ## Example plugin
+
+To add new category to gui use command /exampledrones
+
 [ExampleDrones.jar](files/ExampleDrones.jar)
