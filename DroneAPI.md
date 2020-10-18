@@ -4,6 +4,7 @@
  * [How to setup gui files](#how-to-setup-gui-files)
  * [Ability](#ability)
  * [Follow](#follow)
+ * [Events](#events)
  * [Find target](#find-target)
  * [Healing](#healing)
  * [Example plugin](#example-plugin)
@@ -168,6 +169,27 @@ gui/shop/droneCategory.yml
 
 You can see the default files [here](https://github.com/MathiasMC/BattleDrones/tree/master/src/main/resources)
 
+
+## Events
+```java
+DroneAmmoEvent (Put ammo in drone)
+
+DroneBuyEvent (Player buy a drone)
+
+DroneDamageEvent (Drone is damaged)
+
+DroneKillEvent (Drone is killed)
+
+DroneParkEvent (Drone is parked)
+
+DroneRemoveEvent (Drone is removed by player)
+
+DroneSpawnEvent (Drone is spawned)
+
+DroneUpgradeEvent (Player upgrades a drone)
+
+In some events you can check with Type.PARK, UNPARK, UPGRADE, TELEPORT, COMMAND, SWAP, GUI, COMMAND_ALL, COMMAND_DRONE, COMMAND_PLAYER
+```
 
 ## Example plugin
 
