@@ -22,7 +22,7 @@ myClass.register();
 
 ## How to make a drone with a new category
 
-This will add your new category to the gui files automatically
+This will add your new category to the gui files automatically (only need run once)
 
 ```java
 DroneAPI.getInstance().setupMenu("displayName", lores, "MATERIAL", null, 1, 24, "droneCategory");
