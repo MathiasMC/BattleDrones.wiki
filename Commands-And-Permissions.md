@@ -136,6 +136,10 @@
 > Description: Gives a player ammo.<br>
 > **Note:** `amount` must be 1-64.
 
+> `/battledrones give controller <player> <range>`<br>
+> `battledrones.admin.give`<br>
+> Description: Gives a player one drone controller.<br>
+
 > `/battledrones sound <soundName> <world> <x> <y> <z> <volume> <pitch> (player)`<br>
 > `battledrones.admin.sound`<br>
 > Description: Plays sound.
