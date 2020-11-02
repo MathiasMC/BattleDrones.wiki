@@ -172,23 +172,25 @@ You can see the default files [here](https://github.com/MathiasMC/BattleDrones/t
 
 ## Events
 ```java
-DroneAmmoEvent (Put ammo in drone)
+DroneAmmoEvent (Put ammo in drone) (Type none)
 
-DroneBuyEvent (Player buy a drone)
+DroneBuyEvent (Player buy a drone) (Type none)
 
-DroneDamageEvent (Drone is damaged)
+DroneDamageEvent (Drone is damaged) (Type none)
 
-DroneKillEvent (Drone is killed)
+DroneDeathEvent (Drone is killed) (Type PLAYER, WEAR)
 
-DroneParkEvent (Drone is parked)
+DroneKillEvent (Drone is killed) (Type none)
 
-DroneRemoveEvent (Drone is removed by player)
+DroneParkEvent (Drone is parked) (Type PARK, UNPARK)
 
-DroneSpawnEvent (Drone is spawned)
+DroneRemoveEvent (Drone is removed by player) (Type SWAP GUI, COMMAND_ALL, COMMAND_DRONE, COMMAND_PLAYER)
 
-DroneUpgradeEvent (Player upgrades a drone)
+DroneSpawnEvent (Drone is spawned) (Type SWAP, GUI, TELEPORT, RESPAWN, UPGRADE)
 
-In some events you can check with Type.PARK, UNPARK, UPGRADE, TELEPORT, COMMAND, SWAP, GUI, COMMAND_ALL, COMMAND_DRONE, COMMAND_PLAYER
+DroneUpgradeEvent (Player upgrades a drone) (Type none)
+
+In some events you can check with Type.PARK, UNPARK, UPGRADE, TELEPORT, RESPAWN, COMMAND, SWAP, GUI, COMMAND_ALL, COMMAND_DRONE, COMMAND_PLAYER, PLAYER, WEAR
 ```
 
 ## Example plugin
