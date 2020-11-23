@@ -40,6 +40,10 @@
 > `battledrones.player.park`<br>
 > Description: Park/unpark the drone in current position.
 
+> `/battledrones move`<br>
+> `battledrones.player.move`<br>
+> Description: Move the drone to your current location if in stationary mode.
+
 > `battledrones.player.controller`<br>
 > Description: Access to use controller
 
