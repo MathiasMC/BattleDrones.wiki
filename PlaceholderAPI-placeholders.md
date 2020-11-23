@@ -36,3 +36,18 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 
 > `%battledrones_ammo_percent%`<br/>
 > Description: Returns a ammo of active drone in %.
+
+> `%battledrones_monsters%`<br/>
+> Description: Returns if monsters is enabled or disabled of active drone.
+
+> `%battledrones_animals%`<br/>
+> Description: Returns if animals is enabled or disabled of active drone.
+
+> `%battledrones_players%`<br/>
+> Description: Returns if players is enabled or disabled of active drone.
+
+> `%battledrones_parked%`<br/>
+> Description: Returns if parked is yes or no of active drone.
+
+> `%battledrones_stationary%`<br/>
+> Description: Returns if stationary mode is yes or no of active drone.
