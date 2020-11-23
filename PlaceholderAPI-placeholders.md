@@ -51,3 +51,6 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 
 > `%battledrones_stationary%`<br/>
 > Description: Returns if stationary mode is yes or no of active drone.
+
+> `%battledrones_move%`<br/>
+> Description: Returns yes or no if drone can be moved.
