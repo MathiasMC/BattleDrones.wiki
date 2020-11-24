@@ -148,6 +148,12 @@
 > `battledrones.admin.sound`<br>
 > Description: Plays sound.
 
+> `/battledrones cleanup <drones, projectiles, all> <stopDrone - optional (true or false)>`<br>
+> `battledrones.admin.cleanup`<br>
+> Description: Cleanup stuck drones.
+> `stopDrone` - defines if it should stop drone if player has active.<br>
+> **Note:** stopDrone if not set or false and it found a drone of a player that already has one active it will not remove it, only when player has stopped the drone.
+
 # GUI permission nodes.
 
 > `battledrones.gui.*`<br>
