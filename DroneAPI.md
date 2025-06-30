@@ -11,7 +11,7 @@
 
 ## How to add heads
 ```java
-DroneAPI.getInstance().getDroneHeads().put("head-name", DroneAPI.getInstance().getItemStackManager().getHeadTexture("base64"));
+DroneAPI.getInstance().getDroneHeads().put("head-name", DroneAPI.getInstance().getHeadTexture("url"));
 ```
 
 ## How to register your drone
